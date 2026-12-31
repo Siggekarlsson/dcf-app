@@ -1,6 +1,6 @@
 {
  "source": "Nasdaq Nordic",
- "fetchedAt": "2026-12-30",
+ "fetchedAt": "2026-12-31",
  "companies": [
   {
    "ticker": "4C",
@@ -12,7 +12,7 @@
    "sector": "Teknik",
    "currency": "SEK",
    "price": 5.25,
-   "turnover": 70356
+   "turnover": null
   },
   {
    "ticker": "AAC",
@@ -23,8 +23,8 @@
    "market": "First North",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 96.7,
-   "turnover": 817777
+   "price": 93.5,
+   "turnover": null
   },
   {
    "ticker": "AAK",
@@ -36,7 +36,7 @@
    "sector": "Dagligvaror",
    "currency": "SEK",
    "price": 189.4,
-   "turnover": 22184141
+   "turnover": null
   },
   {
    "ticker": "ABB",
@@ -47,8 +47,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 858,
-   "turnover": 137268595
+   "price": 857.4,
+   "turnover": null
   },
   {
    "ticker": "ABSO",
@@ -59,8 +59,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 269,
-   "turnover": 397542
+   "price": 263,
+   "turnover": null
   },
   {
    "ticker": "ACAD",
@@ -71,8 +71,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 144,
-   "turnover": 1924735
+   "price": 143.8,
+   "turnover": null
   },
   {
    "ticker": "ACARIX",
@@ -83,8 +83,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.131,
-   "turnover": 77342
+   "price": 0.1316,
+   "turnover": null
   },
   {
    "ticker": "ACAST",
@@ -95,8 +95,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 28.75,
-   "turnover": 1748888
+   "price": 28.85,
+   "turnover": null
   },
   {
    "ticker": "ACCON",
@@ -107,8 +107,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 13.38,
-   "turnover": 1836667
+   "price": 13.22,
+   "turnover": null
   },
   {
    "ticker": "PADEL",
@@ -120,7 +120,7 @@
    "sector": "Teknik",
    "currency": "SEK",
    "price": 1.56,
-   "turnover": 969
+   "turnover": null
   },
   {
    "ticker": "ACOU",
@@ -131,8 +131,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 2.2,
-   "turnover": 55336
+   "price": 2.23,
+   "turnover": null
   },
   {
    "ticker": "ACRI-A",
@@ -144,7 +144,7 @@
    "sector": "Fastigheter",
    "currency": "SEK",
    "price": 8.88,
-   "turnover": 7176
+   "turnover": null
   },
   {
    "ticker": "ACRI-B",
@@ -155,8 +155,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 6.44,
-   "turnover": 51739
+   "price": 6.24,
+   "turnover": null
   },
   {
    "ticker": "ACROUD",
@@ -167,8 +167,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 0.0645,
-   "turnover": 45520
+   "price": 0.0725,
+   "turnover": null
   },
   {
    "ticker": "ATIC",
@@ -179,8 +179,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 25.55,
-   "turnover": 564263
+   "price": 26.9,
+   "turnover": null
   },
   {
    "ticker": "ACTI",
@@ -191,8 +191,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 2.865,
-   "turnover": 83266
+   "price": 2.885,
+   "turnover": null
   },
   {
    "ticker": "ACUVI",
@@ -203,8 +203,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 5.66,
-   "turnover": 26948
+   "price": 5.75,
+   "turnover": null
   },
   {
    "ticker": "ALIF-B",
@@ -216,7 +216,7 @@
    "sector": "Hälsovård",
    "currency": "SEK",
    "price": 191.2,
-   "turnover": 2512144
+   "turnover": null
   },
   {
    "ticker": "ANOD-B",
@@ -227,8 +227,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 58.1,
-   "turnover": 7662173
+   "price": 58.2,
+   "turnover": null
   },
   {
    "ticker": "ADDT-B",
@@ -239,8 +239,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 352.2,
-   "turnover": 21311812
+   "price": 351.4,
+   "turnover": null
   },
   {
    "ticker": "ADTR",
@@ -252,7 +252,7 @@
    "sector": "Teknik",
    "currency": "SEK",
    "price": 40.3,
-   "turnover": 256262
+   "turnover": null
   },
   {
    "ticker": "ADVE",
@@ -263,8 +263,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 28.75,
-   "turnover": 8840469
+   "price": 28.6,
+   "turnover": null
   },
   {
    "ticker": "AEC",
@@ -275,8 +275,8 @@
    "market": "First North",
    "sector": "Energi",
    "currency": "SEK",
-   "price": 0.97,
-   "turnover": 479339
+   "price": 0.946,
+   "turnover": null
   },
   {
    "ticker": "AFRY",
@@ -287,8 +287,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 135.9,
-   "turnover": 3258079
+   "price": 135.1,
+   "turnover": null
   },
   {
    "ticker": "AGES-B",
@@ -300,7 +300,7 @@
    "sector": "Råvaror",
    "currency": "SEK",
    "price": 43.2,
-   "turnover": 4320
+   "turnover": null
   },
   {
    "ticker": "AGTIRA-B",
@@ -311,8 +311,8 @@
    "market": "First North",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 2.19,
-   "turnover": 152082
+   "price": 2.18,
+   "turnover": null
   },
   {
    "ticker": "AIRA",
@@ -323,8 +323,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 4.855,
-   "turnover": 198607
+   "price": 4.685,
+   "turnover": null
   },
   {
    "ticker": "AINO",
@@ -347,8 +347,8 @@
    "market": "First North",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 30.5,
-   "turnover": 186409
+   "price": 31.8,
+   "turnover": null
   },
   {
    "ticker": "ALFA",
@@ -359,8 +359,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 546.2,
-   "turnover": 33113753
+   "price": 545.8,
+   "turnover": null
   },
   {
    "ticker": "ALIG",
@@ -371,8 +371,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 131.6,
-   "turnover": 5778498
+   "price": 130.8,
+   "turnover": null
   },
   {
    "ticker": "ALLEI",
@@ -383,8 +383,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 100.1,
-   "turnover": 5073547
+   "price": 99.7,
+   "turnover": null
   },
   {
    "ticker": "ATORX",
@@ -395,8 +395,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 6.49,
-   "turnover": 95392
+   "price": 6.36,
+   "turnover": null
   },
   {
    "ticker": "ALLIGO-B",
@@ -407,8 +407,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 120.4,
-   "turnover": 531131
+   "price": 120.8,
+   "turnover": null
   },
   {
    "ticker": "ALM",
@@ -419,8 +419,8 @@
    "market": "First North",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 34.4,
-   "turnover": 272633
+   "price": 35.3,
+   "turnover": null
   },
   {
    "ticker": "ALM-PREF",
@@ -431,8 +431,8 @@
    "market": "First North",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 79.8,
-   "turnover": 543931
+   "price": 79.9,
+   "turnover": null
   },
   {
    "ticker": "ALPCOT-B",
@@ -443,8 +443,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 1.37,
-   "turnover": 5672
+   "price": 1.42,
+   "turnover": null
   },
   {
    "ticker": "ALTRA",
@@ -455,8 +455,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 91.15,
-   "turnover": 1816426
+   "price": 90.8,
+   "turnover": null
   },
   {
    "ticker": "ALVO-SDB",
@@ -467,8 +467,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 35.2,
-   "turnover": 436540
+   "price": 34.75,
+   "turnover": null
   },
   {
    "ticker": "ALZCUR",
@@ -479,8 +479,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 6.16,
-   "turnover": 593434
+   "price": 6.24,
+   "turnover": null
   },
   {
    "ticker": "ALZ",
@@ -491,8 +491,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.31,
-   "turnover": 348093
+   "price": 0.317,
+   "turnover": null
   },
   {
    "ticker": "AMBEA",
@@ -503,8 +503,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 220.4,
-   "turnover": 6227113
+   "price": 219.4,
+   "turnover": null
   },
   {
    "ticker": "ANNE-B",
@@ -515,8 +515,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 16.45,
-   "turnover": 128532
+   "price": 16.65,
+   "turnover": null
   },
   {
    "ticker": "ANNX",
@@ -527,8 +527,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 11.65,
-   "turnover": 106862
+   "price": 11.7,
+   "turnover": null
   },
   {
    "ticker": "APOTEA",
@@ -540,7 +540,7 @@
    "sector": "Dagligvaror",
    "currency": "SEK",
    "price": 111.7,
-   "turnover": 3761476
+   "turnover": null
   },
   {
    "ticker": "AQ",
@@ -551,8 +551,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 254.6,
-   "turnover": 3899410
+   "price": 253.8,
+   "turnover": null
   },
   {
    "ticker": "ARCOMA",
@@ -563,8 +563,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 7.68,
-   "turnover": 8128
+   "price": 7.54,
+   "turnover": null
   },
   {
    "ticker": "ARCTIC",
@@ -575,8 +575,8 @@
    "market": "First North",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 0.128,
-   "turnover": 82323
+   "price": 0.1284,
+   "turnover": null
   },
   {
    "ticker": "ARFA",
@@ -588,7 +588,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 67.1,
-   "turnover": 603
+   "turnover": null
   },
   {
    "ticker": "ARCT",
@@ -599,8 +599,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 6.09,
-   "turnover": 130511
+   "price": 6.03,
+   "turnover": null
   },
   {
    "ticker": "ARP",
@@ -611,8 +611,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 13.592,
-   "turnover": 30687
+   "price": 13.31,
+   "turnover": null
   },
   {
    "ticker": "ARENIT-SDB",
@@ -623,8 +623,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 109.5,
-   "turnover": 65558
+   "price": 110,
+   "turnover": null
   },
   {
    "ticker": "ARION-SDB",
@@ -635,8 +635,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 14.5,
-   "turnover": 559524
+   "price": 14.68,
+   "turnover": null
   },
   {
    "ticker": "ARJO-B",
@@ -647,8 +647,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 38.88,
-   "turnover": 2859305
+   "price": 38.68,
+   "turnover": null
   },
   {
    "ticker": "ARPL",
@@ -659,8 +659,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 36.9,
-   "turnover": 67238
+   "price": 36.95,
+   "turnover": null
   },
   {
    "ticker": "AGROUP",
@@ -671,8 +671,8 @@
    "market": "First North",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 35.7,
-   "turnover": 19545
+   "price": 35.6,
+   "turnover": null
   },
   {
    "ticker": "ACE",
@@ -683,8 +683,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.3605,
-   "turnover": 261908
+   "price": 0.358,
+   "turnover": null
   },
   {
    "ticker": "ASKER",
@@ -695,8 +695,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 80.3,
-   "turnover": 3419100
+   "price": 80.05,
+   "turnover": null
   },
   {
    "ticker": "ASMDEE-B",
@@ -707,8 +707,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 159.3,
-   "turnover": 6326682
+   "price": 158.9,
+   "turnover": null
   },
   {
    "ticker": "ASSA-B",
@@ -719,8 +719,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 401.4,
-   "turnover": 103461635
+   "price": 402.1,
+   "turnover": null
   },
   {
    "ticker": "AZN",
@@ -731,8 +731,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 1865.5,
-   "turnover": 209126324
+   "price": 1865,
+   "turnover": null
   },
   {
    "ticker": "ATIN",
@@ -743,8 +743,8 @@
    "market": "First North",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 14.3,
-   "turnover": 85
+   "price": 17,
+   "turnover": null
   },
   {
    "ticker": "ATCO-A",
@@ -755,8 +755,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 195.45,
-   "turnover": 94943674
+   "price": 194.6,
+   "turnover": null
   },
   {
    "ticker": "ATCO-B",
@@ -767,8 +767,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 171.45,
-   "turnover": 34929079
+   "price": 170.85,
+   "turnover": null
   },
   {
    "ticker": "ATRLJ-B",
@@ -779,8 +779,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 26.75,
-   "turnover": 1073418
+   "price": 26.8,
+   "turnover": null
   },
   {
    "ticker": "ATT",
@@ -792,7 +792,7 @@
    "sector": "Hälsovård",
    "currency": "SEK",
    "price": 152,
-   "turnover": 10364894
+   "turnover": null
   },
   {
    "ticker": "ALIV-SDB",
@@ -803,8 +803,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 1253,
-   "turnover": 11219637
+   "price": 1245,
+   "turnover": null
   },
   {
    "ticker": "AZA",
@@ -815,8 +815,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 386.3,
-   "turnover": 12408337
+   "price": 386.5,
+   "turnover": null
   },
   {
    "ticker": "AVARDA",
@@ -827,8 +827,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 221,
-   "turnover": 4588246
+   "price": 221.5,
+   "turnover": null
   },
   {
    "ticker": "AVEN",
@@ -839,8 +839,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 6.14,
-   "turnover": 200911
+   "price": 6.16,
+   "turnover": null
   },
   {
    "ticker": "AVT-B",
@@ -851,8 +851,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 2.825,
-   "turnover": 146796
+   "price": 2.88,
+   "turnover": null
   },
   {
    "ticker": "AXFO",
@@ -864,7 +864,7 @@
    "sector": "Dagligvaror",
    "currency": "SEK",
    "price": 282.3,
-   "turnover": 8197323
+   "turnover": null
   },
   {
    "ticker": "AXIC-A",
@@ -875,8 +875,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 1.775,
-   "turnover": 7308
+   "price": 1.77,
+   "turnover": null
   },
   {
    "ticker": "AXOLOT",
@@ -887,8 +887,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 0.1855,
-   "turnover": 105759
+   "price": 0.1885,
+   "turnover": null
   },
   {
    "ticker": "AXVIK",
@@ -899,8 +899,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 57.9,
-   "turnover": 131342
+   "price": 57.5,
+   "turnover": null
   },
   {
    "ticker": "B3",
@@ -911,8 +911,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 26.5,
-   "turnover": 63285
+   "price": 25.2,
+   "turnover": null
   },
   {
    "ticker": "BACTI-B",
@@ -923,20 +923,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 17.1,
-   "turnover": 15750
-  },
-  {
-   "ticker": "BAHN-B",
-   "symbol": "BAHN B",
-   "yahoo": "BAHN-B.ST",
-   "name": "Bahnhof B",
-   "isin": "SE0010442418",
-   "market": "First North",
-   "sector": "Telekom",
-   "currency": "SEK",
-   "price": 62,
-   "turnover": 1914448
+   "price": 17.3,
+   "turnover": null
   },
   {
    "ticker": "BALCO",
@@ -947,8 +935,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 12.8,
-   "turnover": 126177
+   "price": 13.1,
+   "turnover": null
   },
   {
    "ticker": "BUSER",
@@ -960,7 +948,7 @@
    "sector": "Teknik",
    "currency": "SEK",
    "price": 14.6,
-   "turnover": 4176
+   "turnover": null
   },
   {
    "ticker": "BAWAT",
@@ -972,7 +960,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 0.9,
-   "turnover": 15524
+   "turnover": null
   },
   {
    "ticker": "BEGR",
@@ -983,8 +971,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 25.7,
-   "turnover": 72352
+   "price": 25.8,
+   "turnover": null
   },
   {
    "ticker": "BEAMMW-B",
@@ -996,7 +984,7 @@
    "sector": "Teknik",
    "currency": "SEK",
    "price": 17.3,
-   "turnover": 201351
+   "turnover": null
   },
   {
    "ticker": "BEIA-B",
@@ -1007,8 +995,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 365.5,
-   "turnover": 2942464
+   "price": 364.5,
+   "turnover": null
   },
   {
    "ticker": "BEIJ-B",
@@ -1019,8 +1007,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 178.4,
-   "turnover": 7049388
+   "price": 178.8,
+   "turnover": null
   },
   {
    "ticker": "BERG-B",
@@ -1031,8 +1019,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 267.5,
-   "turnover": 1757586
+   "price": 267,
+   "turnover": null
   },
   {
    "ticker": "BERNER-B",
@@ -1044,7 +1032,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 70.8,
-   "turnover": 350800
+   "turnover": null
   },
   {
    "ticker": "BESQAB",
@@ -1055,8 +1043,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 28.1,
-   "turnover": 120288
+   "price": 28.4,
+   "turnover": null
   },
   {
    "ticker": "BESQAB-PREF-B",
@@ -1068,7 +1056,7 @@
    "sector": "Fastigheter",
    "currency": "SEK",
    "price": 98,
-   "turnover": 307631
+   "turnover": null
   },
   {
    "ticker": "BETS-B",
@@ -1079,8 +1067,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 104.9,
-   "turnover": 15645553
+   "price": 104.5,
+   "turnover": null
   },
   {
    "ticker": "BETCO",
@@ -1091,8 +1079,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 58.2,
-   "turnover": 2774702
+   "price": 58.4,
+   "turnover": null
   },
   {
    "ticker": "BHG",
@@ -1103,8 +1091,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 24.62,
-   "turnover": 2446274
+   "price": 24.66,
+   "turnover": null
   },
   {
    "ticker": "BICO",
@@ -1115,8 +1103,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 20.3,
-   "turnover": 3694589
+   "price": 20,
+   "turnover": null
   },
   {
    "ticker": "BILI-A",
@@ -1127,8 +1115,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 157.4,
-   "turnover": 2716755
+   "price": 156.6,
+   "turnover": null
   },
   {
    "ticker": "BILL",
@@ -1139,8 +1127,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 82.3,
-   "turnover": 5164352
+   "price": 82.2,
+   "turnover": null
   },
   {
    "ticker": "BIM",
@@ -1151,8 +1139,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 3.885,
-   "turnover": 131576
+   "price": 4,
+   "turnover": null
   },
   {
    "ticker": "BINERO",
@@ -1163,8 +1151,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 1.5,
-   "turnover": 4458
+   "price": 1.48,
+   "turnover": null
   },
   {
    "ticker": "BIOA-B",
@@ -1175,8 +1163,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 379.8,
-   "turnover": 27986933
+   "price": 377.6,
+   "turnover": null
   },
   {
    "ticker": "BIOEX",
@@ -1187,8 +1175,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 2.63,
-   "turnover": 181832
+   "price": 2.86,
+   "turnover": null
   },
   {
    "ticker": "BIOG-B",
@@ -1199,8 +1187,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 122.1,
-   "turnover": 1847539
+   "price": 121.9,
+   "turnover": null
   },
   {
    "ticker": "BINV",
@@ -1211,8 +1199,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 1.422,
-   "turnover": 1281834
+   "price": 1.418,
+   "turnover": null
   },
   {
    "ticker": "BIOVIC-B",
@@ -1224,7 +1212,7 @@
    "sector": "Hälsovård",
    "currency": "SEK",
    "price": 0.35,
-   "turnover": 11627
+   "turnover": null
   },
   {
    "ticker": "BORG",
@@ -1236,7 +1224,7 @@
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
    "price": 57.8,
-   "turnover": 506419
+   "turnover": null
   },
   {
    "ticker": "BLINC-B",
@@ -1247,8 +1235,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.0248,
-   "turnover": 119219
+   "price": 0.0254,
+   "turnover": null
   },
   {
    "ticker": "BOHO",
@@ -1259,8 +1247,8 @@
    "market": "First North",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 7.14,
-   "turnover": 12802
+   "price": 7.76,
+   "turnover": null
   },
   {
    "ticker": "BOHO-PREF",
@@ -1271,8 +1259,8 @@
    "market": "First North",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 11,
-   "turnover": 13693
+   "price": 10.9,
+   "turnover": null
   },
   {
    "ticker": "BOKUS",
@@ -1283,8 +1271,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 81.4,
-   "turnover": 413012
+   "price": 79.6,
+   "turnover": null
   },
   {
    "ticker": "BOL",
@@ -1295,8 +1283,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 453,
-   "turnover": 125287872
+   "price": 454.4,
+   "turnover": null
   },
   {
    "ticker": "BOMILL",
@@ -1307,8 +1295,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 0.247,
-   "turnover": 197
+   "price": 0.243,
+   "turnover": null
   },
   {
    "ticker": "BONAV-A",
@@ -1320,7 +1308,7 @@
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
    "price": 7.95,
-   "turnover": 218308
+   "turnover": null
   },
   {
    "ticker": "BONAV-B",
@@ -1331,8 +1319,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 8.09,
-   "turnover": 3048760
+   "price": 8.03,
+   "turnover": null
   },
   {
    "ticker": "BONEX",
@@ -1343,8 +1331,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 299.4,
-   "turnover": 27912951
+   "price": 301.4,
+   "turnover": null
   },
   {
    "ticker": "BONG",
@@ -1355,8 +1343,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 0.256,
-   "turnover": 19704
+   "price": 0.247,
+   "turnover": null
   },
   {
    "ticker": "BONAS",
@@ -1368,7 +1356,7 @@
    "sector": "Fastigheter",
    "currency": "SEK",
    "price": 171,
-   "turnover": 171
+   "turnover": null
   },
   {
    "ticker": "BOOZT",
@@ -1379,8 +1367,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 187.2,
-   "turnover": 2939454
+   "price": 185.6,
+   "turnover": null
   },
   {
    "ticker": "BOTX",
@@ -1391,8 +1379,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 8.5,
-   "turnover": 265074
+   "price": 8.53,
+   "turnover": null
   },
   {
    "ticker": "BOUL",
@@ -1403,8 +1391,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 1,
-   "turnover": 62366
+   "price": 1.005,
+   "turnover": null
   },
   {
    "ticker": "BRAIN",
@@ -1415,8 +1403,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 1.286,
-   "turnover": 729265
+   "price": 1.3,
+   "turnover": null
   },
   {
    "ticker": "BRAV",
@@ -1427,8 +1415,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 163.7,
-   "turnover": 10678993
+   "price": 163.8,
+   "turnover": null
   },
   {
    "ticker": "BRIGHT",
@@ -1439,8 +1427,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.167,
-   "turnover": 5594
+   "price": 0.168,
+   "turnover": null
   },
   {
    "ticker": "BRILL",
@@ -1451,8 +1439,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 3.22,
-   "turnover": 421
+   "price": 3.1,
+   "turnover": null
   },
   {
    "ticker": "BRIN-B",
@@ -1463,8 +1451,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 11.45,
-   "turnover": 597367
+   "price": 11.55,
+   "turnover": null
   },
   {
    "ticker": "BMC",
@@ -1475,8 +1463,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 88.6,
-   "turnover": 52222
+   "price": 89.8,
+   "turnover": null
   },
   {
    "ticker": "BTS-B",
@@ -1487,8 +1475,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 323,
-   "turnover": 4431885
+   "price": 323.5,
+   "turnover": null
   },
   {
    "ticker": "BUFAB",
@@ -1499,8 +1487,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 129,
-   "turnover": 2914148
+   "price": 129.2,
+   "turnover": null
   },
   {
    "ticker": "BULTEN",
@@ -1511,8 +1499,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 96.2,
-   "turnover": 2176640
+   "price": 95.7,
+   "turnover": null
   },
   {
    "ticker": "BURE",
@@ -1523,8 +1511,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 342,
-   "turnover": 7426374
+   "price": 339.8,
+   "turnover": null
   },
   {
    "ticker": "BMAX",
@@ -1535,8 +1523,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 68.8,
-   "turnover": 5959556
+   "price": 68.1,
+   "turnover": null
   },
   {
    "ticker": "AJA-B",
@@ -1548,7 +1536,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 47.6,
-   "turnover": 541913
+   "turnover": null
   },
   {
    "ticker": "BYGGP",
@@ -1559,8 +1547,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 43.3,
-   "turnover": 739115
+   "price": 42.9,
+   "turnover": null
   },
   {
    "ticker": "CRAD-B",
@@ -1571,8 +1559,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 24,
-   "turnover": 633454
+   "price": 23.4,
+   "turnover": null
   },
   {
    "ticker": "CAG",
@@ -1583,8 +1571,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 92.2,
-   "turnover": 348313
+   "price": 91.2,
+   "turnover": null
   },
   {
    "ticker": "CALVIK",
@@ -1595,8 +1583,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 113,
-   "turnover": 248328
+   "price": 111,
+   "turnover": null
   },
   {
    "ticker": "CAMX",
@@ -1607,8 +1595,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 854,
-   "turnover": 11571282
+   "price": 847.5,
+   "turnover": null
   },
   {
    "ticker": "CANDLE-B",
@@ -1619,8 +1607,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 30.9,
-   "turnover": 49384
+   "price": 31,
+   "turnover": null
   },
   {
    "ticker": "CANTA",
@@ -1631,8 +1619,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 1.358,
-   "turnover": 817596
+   "price": 1.388,
+   "turnover": null
   },
   {
    "ticker": "CARA",
@@ -1643,8 +1631,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 26.45,
-   "turnover": 586478
+   "price": 26.25,
+   "turnover": null
   },
   {
    "ticker": "CARE",
@@ -1655,8 +1643,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 31.1,
-   "turnover": 454555
+   "price": 31.7,
+   "turnover": null
   },
   {
    "ticker": "CASE",
@@ -1667,8 +1655,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 20,
-   "turnover": 886
+   "price": 20.2,
+   "turnover": null
   },
   {
    "ticker": "CAST",
@@ -1679,8 +1667,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 142.3,
-   "turnover": 16181552
+   "price": 142.65,
+   "turnover": null
   },
   {
    "ticker": "CAT-A",
@@ -1692,7 +1680,7 @@
    "sector": "Finans",
    "currency": "SEK",
    "price": 14.7,
-   "turnover": 367
+   "turnover": null
   },
   {
    "ticker": "CAT-B",
@@ -1703,8 +1691,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 14.42,
-   "turnover": 621143
+   "price": 14.7,
+   "turnover": null
   },
   {
    "ticker": "CATE",
@@ -1715,8 +1703,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 447.4,
-   "turnover": 1546797
+   "price": 447,
+   "turnover": null
   },
   {
    "ticker": "CTM",
@@ -1727,8 +1715,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 1.932,
-   "turnover": 37249
+   "price": 1.918,
+   "turnover": null
   },
   {
    "ticker": "CCC",
@@ -1739,8 +1727,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 12.85,
-   "turnover": 682953
+   "price": 13.1,
+   "turnover": null
   },
   {
    "ticker": "CDON",
@@ -1751,8 +1739,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 36,
-   "turnover": 20343
+   "price": 37.1,
+   "turnover": null
   },
   {
    "ticker": "CEDER",
@@ -1763,8 +1751,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 60.2,
-   "turnover": 220613
+   "price": 60.6,
+   "turnover": null
   },
   {
    "ticker": "CI",
@@ -1775,8 +1763,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 0.025,
-   "turnover": 140975
+   "price": 0.0254,
+   "turnover": null
   },
   {
    "ticker": "CEVI",
@@ -1787,8 +1775,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 230,
-   "turnover": 1772885
+   "price": 229.5,
+   "turnover": null
   },
   {
    "ticker": "CRNO-B",
@@ -1799,8 +1787,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.159,
-   "turnover": 1948244
+   "price": 0.1641,
+   "turnover": null
   },
   {
    "ticker": "CHARGE",
@@ -1812,7 +1800,7 @@
    "sector": "Teknik",
    "currency": "SEK",
    "price": 2.68,
-   "turnover": 9813
+   "turnover": null
   },
   {
    "ticker": "CHECK",
@@ -1823,8 +1811,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 2.26,
-   "turnover": 177861
+   "price": 2.32,
+   "turnover": null
   },
   {
    "ticker": "CHEF",
@@ -1835,8 +1823,8 @@
    "market": "First North",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 83.3,
-   "turnover": 4056879
+   "price": 83.2,
+   "turnover": null
   },
   {
    "ticker": "CIBUS",
@@ -1847,8 +1835,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 138.85,
-   "turnover": 17346250
+   "price": 138.25,
+   "turnover": null
   },
   {
    "ticker": "CINPHA",
@@ -1859,8 +1847,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 12.3,
-   "turnover": 289360
+   "price": 12.34,
+   "turnover": null
   },
   {
    "ticker": "CIRCHE",
@@ -1872,7 +1860,7 @@
    "sector": "Kraftförsörjning",
    "currency": "SEK",
    "price": 0.201,
-   "turnover": 40014
+   "turnover": null
   },
   {
    "ticker": "CLAS-B",
@@ -1883,8 +1871,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 530.5,
-   "turnover": 8774845
+   "price": 527,
+   "turnover": null
   },
   {
    "ticker": "CLAV",
@@ -1895,8 +1883,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 8.285,
-   "turnover": 23781286
+   "price": 8.275,
+   "turnover": null
   },
   {
    "ticker": "CLEM",
@@ -1907,8 +1895,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 5.92,
-   "turnover": 75549
+   "price": 5.8,
+   "turnover": null
   },
   {
    "ticker": "CLIME-B",
@@ -1919,8 +1907,8 @@
    "market": "First North",
    "sector": "Energi",
    "currency": "SEK",
-   "price": 2.81,
-   "turnover": 32271
+   "price": 2.82,
+   "turnover": null
   },
   {
    "ticker": "CLS-B",
@@ -1931,8 +1919,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 1.744,
-   "turnover": 8827
+   "price": 1.758,
+   "turnover": null
   },
   {
    "ticker": "CLA-B",
@@ -1943,8 +1931,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 60.85,
-   "turnover": 7008253
+   "price": 60.35,
+   "turnover": null
   },
   {
    "ticker": "CDMIL",
@@ -1955,8 +1943,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 10.2,
-   "turnover": 19377
+   "price": 10.45,
+   "turnover": null
   },
   {
    "ticker": "COFFEE-B",
@@ -1967,8 +1955,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 21.44,
-   "turnover": 10148790
+   "price": 21.32,
+   "turnover": null
   },
   {
    "ticker": "COLLAX",
@@ -1979,8 +1967,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 0.272,
-   "turnover": 932
+   "price": 0.282,
+   "turnover": null
   },
   {
    "ticker": "CX",
@@ -1991,8 +1979,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 23.9,
-   "turnover": 76143
+   "price": 23.7,
+   "turnover": null
   },
   {
    "ticker": "COMPDM",
@@ -2004,7 +1992,7 @@
    "sector": "Teknik",
    "currency": "SEK",
    "price": 7.4,
-   "turnover": 10423
+   "turnover": null
   },
   {
    "ticker": "CNCJO-B",
@@ -2015,8 +2003,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 45.6,
-   "turnover": 13599
+   "price": 46.1,
+   "turnover": null
   },
   {
    "ticker": "COOR",
@@ -2027,8 +2015,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 58.35,
-   "turnover": 2162781
+   "price": 58.15,
+   "turnover": null
   },
   {
    "ticker": "CORE-A",
@@ -2039,8 +2027,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 3.1,
-   "turnover": 4747
+   "price": 3.2,
+   "turnover": null
   },
   {
    "ticker": "CORE-B",
@@ -2051,8 +2039,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 2.476,
-   "turnover": 1509493
+   "price": 2.458,
+   "turnover": null
   },
   {
    "ticker": "CORE-D",
@@ -2063,8 +2051,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 202,
-   "turnover": 765787
+   "price": 200,
+   "turnover": null
   },
   {
    "ticker": "CORE-PREF",
@@ -2076,7 +2064,7 @@
    "sector": "Fastigheter",
    "currency": "SEK",
    "price": 214,
-   "turnover": 993154
+   "turnover": null
   },
   {
    "ticker": "CLBIO",
@@ -2087,8 +2075,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 13.3,
-   "turnover": 83385
+   "price": 13.2,
+   "turnover": null
   },
   {
    "ticker": "CRED-A",
@@ -2099,8 +2087,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 92.15,
-   "turnover": 2322145
+   "price": 91.9,
+   "turnover": null
   },
   {
    "ticker": "CFISH",
@@ -2111,8 +2099,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 1.322,
-   "turnover": 183401
+   "price": 1.398,
+   "turnover": null
   },
   {
    "ticker": "CTEK",
@@ -2123,8 +2111,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 17.8,
-   "turnover": 838809
+   "price": 17.58,
+   "turnover": null
   },
   {
    "ticker": "CTT",
@@ -2135,8 +2123,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 169.8,
-   "turnover": 251422
+   "price": 170,
+   "turnover": null
   },
   {
    "ticker": "CYNCA",
@@ -2147,8 +2135,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 41.3,
-   "turnover": 6353378
+   "price": 41.1,
+   "turnover": null
   },
   {
    "ticker": "DEDI",
@@ -2159,8 +2147,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 86,
-   "turnover": 950640
+   "price": 83.6,
+   "turnover": null
   },
   {
    "ticker": "DSNO",
@@ -2172,7 +2160,7 @@
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
    "price": 0.152,
-   "turnover": 33783
+   "turnover": null
   },
   {
    "ticker": "DEVP-B",
@@ -2183,8 +2171,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 7.8,
-   "turnover": 106644
+   "price": 7.94,
+   "turnover": null
   },
   {
    "ticker": "DVYSR",
@@ -2196,7 +2184,7 @@
    "sector": "Hälsovård",
    "currency": "SEK",
    "price": 65,
-   "turnover": 303659
+   "turnover": null
   },
   {
    "ticker": "DMYD-B",
@@ -2207,8 +2195,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.922,
-   "turnover": 436890
+   "price": 0.907,
+   "turnover": null
   },
   {
    "ticker": "DICOT",
@@ -2219,8 +2207,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.2046,
-   "turnover": 316282
+   "price": 0.2012,
+   "turnover": null
   },
   {
    "ticker": "DPHA",
@@ -2231,8 +2219,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.838,
-   "turnover": 43144
+   "price": 0.823,
+   "turnover": null
   },
   {
    "ticker": "DIST",
@@ -2243,8 +2231,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.15,
-   "turnover": 3375
+   "price": 0.157,
+   "turnover": null
   },
   {
    "ticker": "DMXSE-SDB",
@@ -2255,8 +2243,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 1.8,
-   "turnover": 87442
+   "price": 1.82,
+   "turnover": null
   },
   {
    "ticker": "DIVIO-B",
@@ -2268,7 +2256,7 @@
    "sector": "Teknik",
    "currency": "SEK",
    "price": 0.0496,
-   "turnover": 18578
+   "turnover": null
   },
   {
    "ticker": "DIOS",
@@ -2279,8 +2267,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 65.85,
-   "turnover": 2224968
+   "price": 65.6,
+   "turnover": null
   },
   {
    "ticker": "DLAB",
@@ -2291,8 +2279,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 4,
-   "turnover": 16762
+   "price": 4.06,
+   "turnover": null
   },
   {
    "ticker": "DOM",
@@ -2303,8 +2291,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 27.82,
-   "turnover": 16250532
+   "price": 27.5,
+   "turnover": null
   },
   {
    "ticker": "DONE",
@@ -2315,8 +2303,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 5.1,
-   "turnover": 328002
+   "price": 5.07,
+   "turnover": null
   },
   {
    "ticker": "DORMY",
@@ -2327,8 +2315,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 70.7,
-   "turnover": 80220
+   "price": 70.5,
+   "turnover": null
   },
   {
    "ticker": "DRIL",
@@ -2339,8 +2327,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 3.7,
-   "turnover": 34263
+   "price": 3.79,
+   "turnover": null
   },
   {
    "ticker": "DUNI",
@@ -2351,8 +2339,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 64.8,
-   "turnover": 1599262
+   "price": 64.3,
+   "turnover": null
   },
   {
    "ticker": "DURC-B",
@@ -2363,8 +2351,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 25.6,
-   "turnover": 470183
+   "price": 26.3,
+   "turnover": null
   },
   {
    "ticker": "DUST",
@@ -2375,8 +2363,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 1.526,
-   "turnover": 1844401
+   "price": 1.55,
+   "turnover": null
   },
   {
    "ticker": "DYVOX",
@@ -2387,8 +2375,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 77.65,
-   "turnover": 4030179
+   "price": 77.8,
+   "turnover": null
   },
   {
    "ticker": "EAST",
@@ -2399,8 +2387,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 49,
-   "turnover": 863372
+   "price": 48.95,
+   "turnover": null
   },
   {
    "ticker": "ALBERT",
@@ -2411,8 +2399,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 4.1,
-   "turnover": 16355
+   "price": 4.15,
+   "turnover": null
   },
   {
    "ticker": "EFFH",
@@ -2423,7 +2411,7 @@
    "market": "First North",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 5.6,
+   "price": 5.55,
    "turnover": null
   },
   {
@@ -2435,8 +2423,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 11.24,
-   "turnover": 2148397
+   "price": 11.22,
+   "turnover": null
   },
   {
    "ticker": "ELAN-B",
@@ -2447,8 +2435,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 68.4,
-   "turnover": 528661
+   "price": 68.2,
+   "turnover": null
   },
   {
    "ticker": "ELUX-A",
@@ -2459,7 +2447,7 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 28.2,
+   "price": 28,
    "turnover": null
   },
   {
@@ -2471,8 +2459,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 27.72,
-   "turnover": 34581467
+   "price": 27.41,
+   "turnover": null
   },
   {
    "ticker": "EPRO-B",
@@ -2483,8 +2471,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 57.2,
-   "turnover": 1321812
+   "price": 57,
+   "turnover": null
   },
   {
    "ticker": "EKTA-B",
@@ -2495,8 +2483,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 60.95,
-   "turnover": 8664228
+   "price": 60.65,
+   "turnover": null
   },
   {
    "ticker": "ELIC",
@@ -2507,8 +2495,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 1.826,
-   "turnover": 368473
+   "price": 1.88,
+   "turnover": null
   },
   {
    "ticker": "ELLOS",
@@ -2519,8 +2507,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 71.5,
-   "turnover": 1353678
+   "price": 73.5,
+   "turnover": null
   },
   {
    "ticker": "ELON",
@@ -2531,8 +2519,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 55.2,
-   "turnover": 1240935
+   "price": 53.8,
+   "turnover": null
   },
   {
    "ticker": "ELTEL",
@@ -2543,8 +2531,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 17.85,
-   "turnover": 2948327
+   "price": 17.55,
+   "turnover": null
   },
   {
    "ticker": "EMB",
@@ -2555,8 +2543,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 0.58,
-   "turnover": 28545
+   "price": 0.576,
+   "turnover": null
   },
   {
    "ticker": "EMBELL",
@@ -2567,8 +2555,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 33.8,
-   "turnover": 18792
+   "price": 33.6,
+   "turnover": null
   },
   {
    "ticker": "EMBRAC-B",
@@ -2579,8 +2567,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 109.15,
-   "turnover": 25240059
+   "price": 109.1,
+   "turnover": null
   },
   {
    "ticker": "EG7",
@@ -2591,8 +2579,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 13.62,
-   "turnover": 863231
+   "price": 13.48,
+   "turnover": null
   },
   {
    "ticker": "ENEA",
@@ -2603,8 +2591,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 55.2,
-   "turnover": 31945599
+   "price": 54.6,
+   "turnover": null
   },
   {
    "ticker": "ENERS",
@@ -2615,8 +2603,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.0005,
-   "turnover": 518
+   "price": 0.0006,
+   "turnover": null
   },
   {
    "ticker": "ENGCON-B",
@@ -2627,8 +2615,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 51.3,
-   "turnover": 3133839
+   "price": 51.2,
+   "turnover": null
   },
   {
    "ticker": "ENRO",
@@ -2639,8 +2627,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 31.8,
-   "turnover": 370673
+   "price": 32,
+   "turnover": null
   },
   {
    "ticker": "ENITY",
@@ -2651,8 +2639,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 87,
-   "turnover": 2904650
+   "price": 86.5,
+   "turnover": null
   },
   {
    "ticker": "ERMA",
@@ -2664,7 +2652,7 @@
    "sector": "Hälsovård",
    "currency": "SEK",
    "price": 0.514,
-   "turnover": 10396
+   "turnover": null
   },
   {
    "ticker": "ENVAR",
@@ -2675,8 +2663,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 46.1,
-   "turnover": 31564
+   "price": 48.1,
+   "turnover": null
   },
   {
    "ticker": "ENZY",
@@ -2687,8 +2675,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 2.19,
-   "turnover": 158873
+   "price": 2.2,
+   "turnover": null
   },
   {
    "ticker": "EOLU-B",
@@ -2699,8 +2687,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Energi",
    "currency": "SEK",
-   "price": 50.9,
-   "turnover": 1570506
+   "price": 50.3,
+   "turnover": null
   },
   {
    "ticker": "EPEN",
@@ -2711,8 +2699,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 156,
-   "turnover": 195201
+   "price": 159.4,
+   "turnover": null
   },
   {
    "ticker": "EPI-A",
@@ -2723,8 +2711,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 241.5,
-   "turnover": 39058849
+   "price": 241.9,
+   "turnover": null
   },
   {
    "ticker": "EPI-B",
@@ -2735,8 +2723,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 205.8,
-   "turnover": 14107408
+   "price": 206,
+   "turnover": null
   },
   {
    "ticker": "EPIS-B",
@@ -2747,8 +2735,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.0673,
-   "turnover": 313342
+   "price": 0.067,
+   "turnover": null
   },
   {
    "ticker": "EQL",
@@ -2759,8 +2747,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 25.9,
-   "turnover": 258774
+   "price": 26,
+   "turnover": null
   },
   {
    "ticker": "EQT",
@@ -2771,8 +2759,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 301.6,
-   "turnover": 62951079
+   "price": 300.3,
+   "turnover": null
   },
   {
    "ticker": "ERIC-A",
@@ -2783,8 +2771,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 113.4,
-   "turnover": 281577
+   "price": 113.2,
+   "turnover": null
   },
   {
    "ticker": "ERIC-B",
@@ -2795,8 +2783,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 113.05,
-   "turnover": 102568812
+   "price": 113.15,
+   "turnover": null
   },
   {
    "ticker": "ESGR-B",
@@ -2807,8 +2795,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 12.25,
-   "turnover": 83985
+   "price": 12.3,
+   "turnover": null
   },
   {
    "ticker": "ESSITY-A",
@@ -2819,8 +2807,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 293,
-   "turnover": 837545
+   "price": 293.5,
+   "turnover": null
   },
   {
    "ticker": "ESSITY-B",
@@ -2832,7 +2820,7 @@
    "sector": "Dagligvaror",
    "currency": "SEK",
    "price": 293.2,
-   "turnover": 32549326
+   "turnover": null
   },
   {
    "ticker": "EVO",
@@ -2843,8 +2831,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 921.4,
-   "turnover": 84399135
+   "price": 923,
+   "turnover": null
   },
   {
    "ticker": "EWRK",
@@ -2855,8 +2843,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 51,
-   "turnover": 552155
+   "price": 51.4,
+   "turnover": null
   },
   {
    "ticker": "EXPRS2",
@@ -2867,8 +2855,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.732,
-   "turnover": 41614
+   "price": 0.73,
+   "turnover": null
   },
   {
    "ticker": "EXS",
@@ -2880,7 +2868,7 @@
    "sector": "Teknik",
    "currency": "SEK",
    "price": 135,
-   "turnover": 574455
+   "turnover": null
   },
   {
    "ticker": "FABG",
@@ -2891,8 +2879,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 73.5,
-   "turnover": 1296520
+   "price": 73.25,
+   "turnover": null
   },
   {
    "ticker": "FAG",
@@ -2903,8 +2891,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 11.18,
-   "turnover": 2302568
+   "price": 11.32,
+   "turnover": null
   },
   {
    "ticker": "FG",
@@ -2915,8 +2903,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 15.34,
-   "turnover": 488428
+   "price": 15.74,
+   "turnover": null
   },
   {
    "ticker": "BALD-B",
@@ -2927,8 +2915,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 57.92,
-   "turnover": 7895010
+   "price": 57.76,
+   "turnover": null
   },
   {
    "ticker": "FASTAT",
@@ -2939,8 +2927,8 @@
    "market": "First North",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 0.1396,
-   "turnover": 41844
+   "price": 0.126,
+   "turnover": null
   },
   {
    "ticker": "EMIL-PREF",
@@ -2951,8 +2939,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 29.85,
-   "turnover": 731024
+   "price": 29.8,
+   "turnover": null
   },
   {
    "ticker": "EMIL-B",
@@ -2963,8 +2951,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 48.9,
-   "turnover": 150586
+   "price": 49,
+   "turnover": null
   },
   {
    "ticker": "FPAR-A",
@@ -2975,8 +2963,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 39.7,
-   "turnover": 788261
+   "price": 40,
+   "turnover": null
   },
   {
    "ticker": "FPAR-D",
@@ -2987,8 +2975,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 68.8,
-   "turnover": 286440
+   "price": 69.1,
+   "turnover": null
   },
   {
    "ticker": "FOI-B",
@@ -2999,8 +2987,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 361,
-   "turnover": 505704
+   "price": 359.5,
+   "turnover": null
   },
   {
    "ticker": "FERRO",
@@ -3011,8 +2999,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 3.17,
-   "turnover": 69000
+   "price": 3.33,
+   "turnover": null
   },
   {
    "ticker": "FNM",
@@ -3023,8 +3011,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 142.5,
-   "turnover": 2876646
+   "price": 141.5,
+   "turnover": null
   },
   {
    "ticker": "FIRE",
@@ -3035,8 +3023,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 162,
-   "turnover": 254028
+   "price": 160,
+   "turnover": null
   },
   {
    "ticker": "FIRST-B",
@@ -3047,8 +3035,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 1.26,
-   "turnover": 4912
+   "price": 1.3,
+   "turnover": null
   },
   {
    "ticker": "FLAT-B",
@@ -3059,8 +3047,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 10.11,
-   "turnover": 1209159
+   "price": 9.98,
+   "turnover": null
   },
   {
    "ticker": "FLERIE",
@@ -3071,8 +3059,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 13.4,
-   "turnover": 709583
+   "price": 13.25,
+   "turnover": null
   },
   {
    "ticker": "FLEXM",
@@ -3084,7 +3072,7 @@
    "sector": "Teknik",
    "currency": "SEK",
    "price": 2.9,
-   "turnover": 24751
+   "turnover": null
   },
   {
    "ticker": "FLEXQ",
@@ -3095,8 +3083,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 35.7,
-   "turnover": 213967
+   "price": 35.4,
+   "turnover": null
   },
   {
    "ticker": "FLOWS",
@@ -3107,8 +3095,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 3.06,
-   "turnover": 111384
+   "price": 2.96,
+   "turnover": null
   },
   {
    "ticker": "FLUI",
@@ -3119,8 +3107,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 15.6,
-   "turnover": 47320
+   "price": 15.5,
+   "turnover": null
   },
   {
    "ticker": "FLUO",
@@ -3131,8 +3119,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 22,
-   "turnover": 578355
+   "price": 22.9,
+   "turnover": null
   },
   {
    "ticker": "FMM-B",
@@ -3143,8 +3131,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 111.5,
-   "turnover": 1994833
+   "price": 111,
+   "turnover": null
   },
   {
    "ticker": "FNOVA-B",
@@ -3155,8 +3143,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 24.1,
-   "turnover": 299126
+   "price": 23.9,
+   "turnover": null
   },
   {
    "ticker": "FRACTL",
@@ -3167,8 +3155,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 15.12,
-   "turnover": 360982
+   "price": 16,
+   "turnover": null
   },
   {
    "ticker": "FRAG",
@@ -3179,8 +3167,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 3.49,
-   "turnover": 60798
+   "price": 3.48,
+   "turnover": null
   },
   {
    "ticker": "FRAM-B",
@@ -3191,7 +3179,7 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 1.855,
+   "price": 1.84,
    "turnover": null
   },
   {
@@ -3203,8 +3191,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 0.955,
-   "turnover": 726411
+   "price": 0.97,
+   "turnover": null
   },
   {
    "ticker": "FREJA",
@@ -3215,8 +3203,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 23.8,
-   "turnover": 1644291
+   "price": 25,
+   "turnover": null
   },
   {
    "ticker": "FSPORT",
@@ -3227,8 +3215,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 0.016,
-   "turnover": 52194
+   "price": 0.017,
+   "turnover": null
   },
   {
    "ticker": "G5EN",
@@ -3239,8 +3227,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 83.8,
-   "turnover": 467952
+   "price": 82.2,
+   "turnover": null
   },
   {
    "ticker": "GABA",
@@ -3251,8 +3239,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.016,
-   "turnover": 29655
+   "price": 0.0146,
+   "turnover": null
   },
   {
    "ticker": "GCOR",
@@ -3263,8 +3251,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 0.786,
-   "turnover": 47909
+   "price": 0.77,
+   "turnover": null
   },
   {
    "ticker": "GAPW-B",
@@ -3275,8 +3263,8 @@
    "market": "First North",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 5.1,
-   "turnover": 706162
+   "price": 5.06,
+   "turnover": null
   },
   {
    "ticker": "GARO",
@@ -3287,8 +3275,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 13.4,
-   "turnover": 364682
+   "price": 13.22,
+   "turnover": null
   },
   {
    "ticker": "GPX",
@@ -3299,7 +3287,7 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 4.24,
+   "price": 4.28,
    "turnover": null
   },
   {
@@ -3311,8 +3299,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 41.15,
-   "turnover": 1270164
+   "price": 41.65,
+   "turnover": null
   },
   {
    "ticker": "GPG",
@@ -3323,8 +3311,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 33.5,
-   "turnover": 400093
+   "price": 33.7,
+   "turnover": null
   },
   {
    "ticker": "GENO",
@@ -3335,8 +3323,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 25.85,
-   "turnover": 1074649
+   "price": 25.5,
+   "turnover": null
   },
   {
    "ticker": "G2M",
@@ -3347,8 +3335,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 4.15,
-   "turnover": 414626
+   "price": 4.035,
+   "turnover": null
   },
   {
    "ticker": "GETI-B",
@@ -3359,8 +3347,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 296.5,
-   "turnover": 9497776
+   "price": 296.1,
+   "turnover": null
   },
   {
    "ticker": "GIG-SDB",
@@ -3371,8 +3359,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 1.975,
-   "turnover": 17168
+   "price": 1.96,
+   "turnover": null
   },
   {
    "ticker": "GIGA",
@@ -3383,8 +3371,8 @@
    "market": "First North",
    "sector": "Kraftförsörjning",
    "currency": "SEK",
-   "price": 0.493,
-   "turnover": 20501
+   "price": 0.53,
+   "turnover": null
   },
   {
    "ticker": "GSKR-SDB",
@@ -3396,7 +3384,7 @@
    "sector": "Råvaror",
    "currency": "SEK",
    "price": 15,
-   "turnover": 6020
+   "turnover": null
   },
   {
    "ticker": "GOMX",
@@ -3407,8 +3395,8 @@
    "market": "First North",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 12.76,
-   "turnover": 3929632
+   "price": 12.92,
+   "turnover": null
   },
   {
    "ticker": "GBK",
@@ -3419,8 +3407,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 1.116,
-   "turnover": 286688
+   "price": 1.2,
+   "turnover": null
   },
   {
    "ticker": "GOTL-A",
@@ -3443,8 +3431,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 208,
-   "turnover": 205868
+   "price": 210,
+   "turnover": null
   },
   {
    "ticker": "GRANGX",
@@ -3455,8 +3443,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 14.86,
-   "turnover": 1558189
+   "price": 15.18,
+   "turnover": null
   },
   {
    "ticker": "GREAT",
@@ -3467,8 +3455,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 5.08,
-   "turnover": 98637
+   "price": 5.14,
+   "turnover": null
   },
   {
    "ticker": "GREEN",
@@ -3479,8 +3467,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 11.38,
-   "turnover": 2058685
+   "price": 11.54,
+   "turnover": null
   },
   {
    "ticker": "VISC",
@@ -3491,8 +3479,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 15.62,
-   "turnover": 10526691
+   "price": 15.28,
+   "turnover": null
   },
   {
    "ticker": "GRNG",
@@ -3503,8 +3491,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 166.9,
-   "turnover": 3024022
+   "price": 166.4,
+   "turnover": null
   },
   {
    "ticker": "GGEO",
@@ -3515,8 +3503,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 9.5,
-   "turnover": 48929
+   "price": 9.28,
+   "turnover": null
   },
   {
    "ticker": "GULD",
@@ -3527,8 +3515,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 9.14,
-   "turnover": 199500
+   "price": 9.22,
+   "turnover": null
   },
   {
    "ticker": "HACK",
@@ -3539,8 +3527,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 58.85,
-   "turnover": 12467835
+   "price": 58.95,
+   "turnover": null
   },
   {
    "ticker": "HAKI-A",
@@ -3552,7 +3540,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 19.6,
-   "turnover": 418
+   "turnover": null
   },
   {
    "ticker": "HAKI-B",
@@ -3563,8 +3551,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 18.45,
-   "turnover": 18140
+   "price": 19.1,
+   "turnover": null
   },
   {
    "ticker": "HNSA",
@@ -3575,8 +3563,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 29.52,
-   "turnover": 9302161
+   "price": 29.2,
+   "turnover": null
   },
   {
    "ticker": "HANZA",
@@ -3587,8 +3575,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 173.6,
-   "turnover": 4606339
+   "price": 172.2,
+   "turnover": null
   },
   {
    "ticker": "HASKO-B",
@@ -3599,8 +3587,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 54,
-   "turnover": 535900
+   "price": 54.2,
+   "turnover": null
   },
   {
    "ticker": "HAV-B",
@@ -3611,8 +3599,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 14.5,
-   "turnover": 24102
+   "price": 14.58,
+   "turnover": null
   },
   {
    "ticker": "HAYPP",
@@ -3623,8 +3611,8 @@
    "market": "First North",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 157.2,
-   "turnover": 974793
+   "price": 156.2,
+   "turnover": null
   },
   {
    "ticker": "HEBA-B",
@@ -3635,8 +3623,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 27.65,
-   "turnover": 791733
+   "price": 27.6,
+   "turnover": null
   },
   {
    "ticker": "HEGR",
@@ -3647,8 +3635,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 0.58,
-   "turnover": 20309
+   "price": 0.575,
+   "turnover": null
   },
   {
    "ticker": "HEIM-PREF",
@@ -3660,7 +3648,7 @@
    "sector": "Fastigheter",
    "currency": "SEK",
    "price": 18,
-   "turnover": 989798
+   "turnover": null
   },
   {
    "ticker": "HEM",
@@ -3671,8 +3659,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 46.82,
-   "turnover": 10557603
+   "price": 46.46,
+   "turnover": null
   },
   {
    "ticker": "HM-B",
@@ -3683,8 +3671,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 174.7,
-   "turnover": 61641878
+   "price": 174.25,
+   "turnover": null
   },
   {
    "ticker": "HERNO-B",
@@ -3695,8 +3683,8 @@
    "market": "First North",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 5,
-   "turnover": 97874
+   "price": 4.8,
+   "turnover": null
   },
   {
    "ticker": "HEXA-B",
@@ -3707,8 +3695,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 108.9,
-   "turnover": 129769203
+   "price": 109.2,
+   "turnover": null
   },
   {
    "ticker": "HTRO",
@@ -3719,8 +3707,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 40.95,
-   "turnover": 11126608
+   "price": 40.58,
+   "turnover": null
   },
   {
    "ticker": "HEXI",
@@ -3731,8 +3719,8 @@
    "market": "First North",
    "sector": "Energi",
    "currency": "SEK",
-   "price": 0.085,
-   "turnover": 31147
+   "price": 0.0888,
+   "turnover": null
   },
   {
    "ticker": "HPOL-B",
@@ -3743,8 +3731,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 95.1,
-   "turnover": 4695631
+   "price": 94.35,
+   "turnover": null
   },
   {
    "ticker": "HIGHCO-B",
@@ -3755,8 +3743,8 @@
    "market": "First North",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 23.2,
-   "turnover": 22940
+   "price": 26,
+   "turnover": null
   },
   {
    "ticker": "HILB-B",
@@ -3767,8 +3755,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 0.1564,
-   "turnover": 661847
+   "price": 0.151,
+   "turnover": null
   },
   {
    "ticker": "HMS",
@@ -3779,8 +3767,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 539.5,
-   "turnover": 2386821
+   "price": 538.5,
+   "turnover": null
   },
   {
    "ticker": "HOFI",
@@ -3791,8 +3779,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 198.5,
-   "turnover": 3156003
+   "price": 198.7,
+   "turnover": null
   },
   {
    "ticker": "HOLM-A",
@@ -3803,8 +3791,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 283,
-   "turnover": 357570
+   "price": 284,
+   "turnover": null
   },
   {
    "ticker": "HOLM-B",
@@ -3815,8 +3803,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 282.2,
-   "turnover": 6165280
+   "price": 281.6,
+   "turnover": null
   },
   {
    "ticker": "HUFV-A",
@@ -3827,8 +3815,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 123.1,
-   "turnover": 4285716
+   "price": 122.8,
+   "turnover": null
   },
   {
    "ticker": "HUMBLE",
@@ -3839,8 +3827,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 6.56,
-   "turnover": 1847036
+   "price": 6.59,
+   "turnover": null
   },
   {
    "ticker": "HUSQ-A",
@@ -3851,8 +3839,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 32.5,
-   "turnover": 483850
+   "price": 32.3,
+   "turnover": null
   },
   {
    "ticker": "HUSQ-B",
@@ -3863,8 +3851,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 32.54,
-   "turnover": 5157466
+   "price": 32.34,
+   "turnover": null
   },
   {
    "ticker": "ITECH",
@@ -3875,8 +3863,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 70.8,
-   "turnover": 342778
+   "price": 70.5,
+   "turnover": null
   },
   {
    "ticker": "ICO",
@@ -3888,7 +3876,7 @@
    "sector": "Hälsovård",
    "currency": "SEK",
    "price": 1.02,
-   "turnover": 9120
+   "turnover": null
   },
   {
    "ticker": "IDLDX",
@@ -3899,8 +3887,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.301,
-   "turnover": 15183
+   "price": 0.399,
+   "turnover": null
   },
   {
    "ticker": "IDUN-B",
@@ -3911,8 +3899,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 322,
-   "turnover": 687445
+   "price": 328,
+   "turnover": null
   },
   {
    "ticker": "IS",
@@ -3923,8 +3911,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 0.598,
-   "turnover": 16518
+   "price": 0.594,
+   "turnover": null
   },
   {
    "ticker": "IMMNOV",
@@ -3935,8 +3923,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.0228,
-   "turnover": 236573
+   "price": 0.0226,
+   "turnover": null
   },
   {
    "ticker": "IMPC",
@@ -3947,8 +3935,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 2.71,
-   "turnover": 41874
+   "price": 2.74,
+   "turnover": null
   },
   {
    "ticker": "IMP-A-SDB",
@@ -3959,8 +3947,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 64.2,
-   "turnover": 1382220
+   "price": 64.9,
+   "turnover": null
   },
   {
    "ticker": "INCOAX",
@@ -3971,8 +3959,8 @@
    "market": "First North",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 0.0088,
-   "turnover": 2691
+   "price": 0.0086,
+   "turnover": null
   },
   {
    "ticker": "INDEXO",
@@ -3983,8 +3971,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "EUR",
-   "price": 2.44,
-   "turnover": 11982
+   "price": 2.35,
+   "turnover": null
   },
   {
    "ticker": "INDU-A",
@@ -3995,8 +3983,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 548,
-   "turnover": 5864654
+   "price": 547.5,
+   "turnover": null
   },
   {
    "ticker": "INDU-C",
@@ -4007,8 +3995,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 548,
-   "turnover": 33527226
+   "price": 546.8,
+   "turnover": null
   },
   {
    "ticker": "INDT",
@@ -4020,7 +4008,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 271,
-   "turnover": 4684961
+   "turnover": null
   },
   {
    "ticker": "IBT-B",
@@ -4031,8 +4019,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 69.5,
-   "turnover": 13342
+   "price": 69.4,
+   "turnover": null
   },
   {
    "ticker": "INISS-B",
@@ -4043,8 +4031,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 85.6,
-   "turnover": 584441
+   "price": 84.2,
+   "turnover": null
   },
   {
    "ticker": "INIT",
@@ -4055,8 +4043,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 2.07,
-   "turnover": 241805
+   "price": 2.05,
+   "turnover": null
   },
   {
    "ticker": "INQ",
@@ -4067,8 +4055,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.1248,
-   "turnover": 49584
+   "price": 0.126,
+   "turnover": null
   },
   {
    "ticker": "INSTAL",
@@ -4079,8 +4067,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 46.5,
-   "turnover": 2227097
+   "price": 46.4,
+   "turnover": null
   },
   {
    "ticker": "INTEA-B",
@@ -4091,8 +4079,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 79.3,
-   "turnover": 475963
+   "price": 79.1,
+   "turnover": null
   },
   {
    "ticker": "INTEA-D",
@@ -4103,8 +4091,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 31.3,
-   "turnover": 1182267
+   "price": 31.2,
+   "turnover": null
   },
   {
    "ticker": "INTEG-B",
@@ -4115,8 +4103,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 12.5,
-   "turnover": 566140
+   "price": 12.38,
+   "turnover": null
   },
   {
    "ticker": "IPCO",
@@ -4127,8 +4115,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Energi",
    "currency": "SEK",
-   "price": 265.4,
-   "turnover": 5277835
+   "price": 266.6,
+   "turnover": null
   },
   {
    "ticker": "IVACC",
@@ -4140,7 +4128,7 @@
    "sector": "Hälsovård",
    "currency": "SEK",
    "price": 0.708,
-   "turnover": 96074
+   "turnover": null
   },
   {
    "ticker": "INTRUM",
@@ -4151,8 +4139,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 2.088,
-   "turnover": 10019121
+   "price": 2.094,
+   "turnover": null
   },
   {
    "ticker": "INVE-A",
@@ -4163,8 +4151,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 420.5,
-   "turnover": 51740820
+   "price": 420.1,
+   "turnover": null
   },
   {
    "ticker": "INVE-B",
@@ -4175,8 +4163,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 427.2,
-   "turnover": 333277558
+   "price": 426.25,
+   "turnover": null
   },
   {
    "ticker": "IVSO",
@@ -4187,8 +4175,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 212.2,
-   "turnover": 5941814
+   "price": 211.8,
+   "turnover": null
   },
   {
    "ticker": "INWI",
@@ -4199,8 +4187,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 183.1,
-   "turnover": 4531102
+   "price": 182.5,
+   "turnover": null
   },
   {
    "ticker": "IRIS",
@@ -4211,8 +4199,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.253,
-   "turnover": 7281
+   "price": 0.259,
+   "turnover": null
   },
   {
    "ticker": "IRLAB-A",
@@ -4223,8 +4211,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.809,
-   "turnover": 415054
+   "price": 0.82,
+   "turnover": null
   },
   {
    "ticker": "ISOFOL",
@@ -4235,8 +4223,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.955,
-   "turnover": 781821
+   "price": 0.953,
+   "turnover": null
   },
   {
    "ticker": "ITAB",
@@ -4247,8 +4235,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 17.2,
-   "turnover": 875833
+   "price": 17,
+   "turnover": null
   },
   {
    "ticker": "IZAFE-B",
@@ -4259,8 +4247,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.1835,
-   "turnover": 18613
+   "price": 0.1955,
+   "turnover": null
   },
   {
    "ticker": "JLT",
@@ -4272,7 +4260,7 @@
    "sector": "Teknik",
    "currency": "SEK",
    "price": 1.14,
-   "turnover": 7756
+   "turnover": null
   },
   {
    "ticker": "JM",
@@ -4283,8 +4271,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 146.7,
-   "turnover": 7112752
+   "price": 145.9,
+   "turnover": null
   },
   {
    "ticker": "JOMA",
@@ -4295,8 +4283,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 58.7,
-   "turnover": 148102
+   "price": 58.5,
+   "turnover": null
   },
   {
    "ticker": "KFAST-B",
@@ -4307,8 +4295,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 10.58,
-   "turnover": 293364
+   "price": 10.56,
+   "turnover": null
   },
   {
    "ticker": "K2A-B",
@@ -4319,8 +4307,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 3.74,
-   "turnover": 214845
+   "price": 3.7,
+   "turnover": null
   },
   {
    "ticker": "K2A-PREF",
@@ -4332,7 +4320,7 @@
    "sector": "Fastigheter",
    "currency": "SEK",
    "price": 80.4,
-   "turnover": 82676
+   "turnover": null
   },
   {
    "ticker": "K33",
@@ -4344,7 +4332,7 @@
    "sector": "Teknik",
    "currency": "SEK",
    "price": 0.0123,
-   "turnover": 312356
+   "turnover": null
   },
   {
    "ticker": "KABE-B",
@@ -4355,8 +4343,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 258,
-   "turnover": 1518357
+   "price": 262,
+   "turnover": null
   },
   {
    "ticker": "KAKEL",
@@ -4379,8 +4367,8 @@
    "market": "First North",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 206,
-   "turnover": 180013
+   "price": 205,
+   "turnover": null
   },
   {
    "ticker": "KAMBI",
@@ -4391,8 +4379,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 178.6,
-   "turnover": 6786809
+   "price": 175.8,
+   "turnover": null
   },
   {
    "ticker": "KARNEL-B",
@@ -4403,8 +4391,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 86.7,
-   "turnover": 1740163
+   "price": 86.6,
+   "turnover": null
   },
   {
    "ticker": "KAR",
@@ -4415,8 +4403,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 87.4,
-   "turnover": 1772979
+   "price": 87.1,
+   "turnover": null
   },
   {
    "ticker": "KBC",
@@ -4427,8 +4415,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 34.9,
-   "turnover": 199673
+   "price": 36,
+   "turnover": null
   },
   {
    "ticker": "KDV-B",
@@ -4439,8 +4427,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.158,
-   "turnover": 84738
+   "price": 0.16,
+   "turnover": null
   },
   {
    "ticker": "KEBNI-B",
@@ -4451,8 +4439,8 @@
    "market": "First North",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 0.6345,
-   "turnover": 203259
+   "price": 0.658,
+   "turnover": null
   },
   {
    "ticker": "KENH",
@@ -4463,8 +4451,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 2.24,
-   "turnover": 28283
+   "price": 2.38,
+   "turnover": null
   },
   {
    "ticker": "KEOC",
@@ -4475,8 +4463,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Energi",
    "currency": "SEK",
-   "price": 4.67,
-   "turnover": 4650241
+   "price": 4.615,
+   "turnover": null
   },
   {
    "ticker": "BRAVE",
@@ -4487,8 +4475,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 0.672,
-   "turnover": 135663
+   "price": 0.702,
+   "turnover": null
   },
   {
    "ticker": "KINV-A",
@@ -4500,7 +4488,7 @@
    "sector": "Finans",
    "currency": "SEK",
    "price": 82,
-   "turnover": 242737
+   "turnover": null
   },
   {
    "ticker": "KINV-B",
@@ -4511,8 +4499,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 77.14,
-   "turnover": 20407550
+   "price": 76.62,
+   "turnover": null
   },
   {
    "ticker": "KJELL",
@@ -4523,8 +4511,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 19.1,
-   "turnover": 4463480
+   "price": 18.8,
+   "turnover": null
   },
   {
    "ticker": "KLAR",
@@ -4535,8 +4523,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.4865,
-   "turnover": 50003
+   "price": 0.609,
+   "turnover": null
   },
   {
    "ticker": "KLIMAT",
@@ -4547,8 +4535,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 3.67,
-   "turnover": 14544
+   "price": 4,
+   "turnover": null
   },
   {
    "ticker": "KNOW",
@@ -4559,8 +4547,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 138.8,
-   "turnover": 1961314
+   "price": 139.8,
+   "turnover": null
   },
   {
    "ticker": "LAGR-B",
@@ -4571,8 +4559,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 239.6,
-   "turnover": 11558598
+   "price": 239.4,
+   "turnover": null
   },
   {
    "ticker": "LAMM-B",
@@ -4583,8 +4571,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 27.7,
-   "turnover": 290306
+   "price": 27,
+   "turnover": null
   },
   {
    "ticker": "LATO-B",
@@ -4595,8 +4583,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 220.3,
-   "turnover": 11224413
+   "price": 220,
+   "turnover": null
   },
   {
    "ticker": "LEA",
@@ -4607,8 +4595,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 13.4,
-   "turnover": 64076
+   "price": 13.5,
+   "turnover": null
   },
   {
    "ticker": "LEMSE",
@@ -4620,7 +4608,7 @@
    "sector": "Råvaror",
    "currency": "SEK",
    "price": 0.92,
-   "turnover": 79596
+   "turnover": null
   },
   {
    "ticker": "LIFCO-B",
@@ -4631,8 +4619,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 313.2,
-   "turnover": 46697721
+   "price": 312.4,
+   "turnover": null
   },
   {
    "ticker": "LIME",
@@ -4643,8 +4631,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 250,
-   "turnover": 1437564
+   "price": 250.5,
+   "turnover": null
   },
   {
    "ticker": "LINC",
@@ -4655,8 +4643,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 77.2,
-   "turnover": 1749210
+   "price": 77.3,
+   "turnover": null
   },
   {
    "ticker": "LIAB",
@@ -4667,8 +4655,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 127.6,
-   "turnover": 4074944
+   "price": 127.2,
+   "turnover": null
   },
   {
    "ticker": "LMGAB",
@@ -4679,8 +4667,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 67.55,
-   "turnover": 2392077
+   "price": 66.05,
+   "turnover": null
   },
   {
    "ticker": "LITI",
@@ -4691,8 +4679,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 8.24,
-   "turnover": 96682
+   "price": 8.42,
+   "turnover": null
   },
   {
    "ticker": "LOGI-B",
@@ -4703,8 +4691,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 17.18,
-   "turnover": 10462215
+   "price": 17.2,
+   "turnover": null
   },
   {
    "ticker": "LOOMIS",
@@ -4715,8 +4703,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 606.5,
-   "turnover": 3379429
+   "price": 600,
+   "turnover": null
   },
   {
    "ticker": "LOYAL",
@@ -4727,8 +4715,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 6.8,
-   "turnover": 28253
+   "price": 7.04,
+   "turnover": null
   },
   {
    "ticker": "LUC",
@@ -4739,8 +4727,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 1.018,
-   "turnover": 253094
+   "price": 1.012,
+   "turnover": null
   },
   {
    "ticker": "LUMEN",
@@ -4751,8 +4739,8 @@
    "market": "First North",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 39,
-   "turnover": 257695
+   "price": 39.6,
+   "turnover": null
   },
   {
    "ticker": "LUND-B",
@@ -4763,8 +4751,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 587.5,
-   "turnover": 17693101
+   "price": 585,
+   "turnover": null
   },
   {
    "ticker": "LUG",
@@ -4775,8 +4763,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 715.6,
-   "turnover": 23350134
+   "price": 717.6,
+   "turnover": null
   },
   {
    "ticker": "LUMI",
@@ -4787,8 +4775,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 189.1,
-   "turnover": 48780105
+   "price": 189.35,
+   "turnover": null
   },
   {
    "ticker": "LXB",
@@ -4800,7 +4788,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 3.12,
-   "turnover": 6264
+   "turnover": null
   },
   {
    "ticker": "LYGRD",
@@ -4811,8 +4799,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 2.71,
-   "turnover": 149895
+   "price": 2.65,
+   "turnover": null
   },
   {
    "ticker": "LYKO-A",
@@ -4823,8 +4811,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 130.8,
-   "turnover": 1850591
+   "price": 127.4,
+   "turnover": null
   },
   {
    "ticker": "LARK",
@@ -4835,7 +4823,7 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 2.3,
+   "price": 2.23,
    "turnover": null
   },
   {
@@ -4848,7 +4836,7 @@
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
    "price": 0.682,
-   "turnover": 1182
+   "turnover": null
   },
   {
    "ticker": "MAGI",
@@ -4860,7 +4848,7 @@
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
    "price": 9.66,
-   "turnover": 33470
+   "turnover": null
   },
   {
    "ticker": "MEAB-B",
@@ -4871,8 +4859,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 37.1,
-   "turnover": 311740
+   "price": 34.8,
+   "turnover": null
   },
   {
    "ticker": "MANG",
@@ -4883,8 +4871,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 1310,
-   "turnover": 31430
+   "price": 1600,
+   "turnover": null
   },
   {
    "ticker": "MANTEX",
@@ -4895,8 +4883,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 4.68,
-   "turnover": 7220
+   "price": 4.61,
+   "turnover": null
   },
   {
    "ticker": "MAVEN",
@@ -4907,8 +4895,8 @@
    "market": "First North",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 5,
-   "turnover": 53866
+   "price": 5.3,
+   "turnover": null
   },
   {
    "ticker": "MAXENT-B",
@@ -4919,8 +4907,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 0.15,
-   "turnover": 202
+   "price": 0.075,
+   "turnover": null
   },
   {
    "ticker": "MCAP",
@@ -4931,8 +4919,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 564,
-   "turnover": 556926
+   "price": 562.5,
+   "turnover": null
   },
   {
    "ticker": "MCOV-B",
@@ -4943,8 +4931,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 270.5,
-   "turnover": 2200472
+   "price": 270,
+   "turnover": null
   },
   {
    "ticker": "MVIR",
@@ -4955,8 +4943,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 2.28,
-   "turnover": 10985148
+   "price": 2.29,
+   "turnover": null
   },
   {
    "ticker": "MEDS",
@@ -4967,8 +4955,8 @@
    "market": "First North",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 28.8,
-   "turnover": 385231
+   "price": 29.6,
+   "turnover": null
   },
   {
    "ticker": "MEKO",
@@ -4979,8 +4967,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 53.75,
-   "turnover": 3516198
+   "price": 53.7,
+   "turnover": null
   },
   {
    "ticker": "IMMU",
@@ -4991,8 +4979,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 4.89,
-   "turnover": 67164
+   "price": 4.95,
+   "turnover": null
   },
   {
    "ticker": "MNTC",
@@ -5003,8 +4991,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 15.9,
-   "turnover": 75028
+   "price": 16.3,
+   "turnover": null
   },
   {
    "ticker": "MER",
@@ -5015,8 +5003,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Energi",
    "currency": "SEK",
-   "price": 12.5,
-   "turnover": 5979732
+   "price": 12.46,
+   "turnover": null
   },
   {
    "ticker": "META",
@@ -5027,8 +5015,8 @@
    "market": "First North",
    "sector": "Energi",
    "currency": "SEK",
-   "price": 0.0623,
-   "turnover": 251153
+   "price": 0.061,
+   "turnover": null
   },
   {
    "ticker": "MSAB-B",
@@ -5039,8 +5027,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 132.5,
-   "turnover": 5865323
+   "price": 130.5,
+   "turnover": null
   },
   {
    "ticker": "MSON-A",
@@ -5063,8 +5051,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 11.75,
-   "turnover": 32019
+   "price": 11.55,
+   "turnover": null
   },
   {
    "ticker": "MIDS",
@@ -5075,8 +5063,8 @@
    "market": "First North",
    "sector": "Energi",
    "currency": "SEK",
-   "price": 1.158,
-   "turnover": 647911
+   "price": 1.178,
+   "turnover": null
   },
   {
    "ticker": "MILDEF",
@@ -5087,8 +5075,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 306.6,
-   "turnover": 36237723
+   "price": 307.4,
+   "turnover": null
   },
   {
    "ticker": "MINEST",
@@ -5099,8 +5087,8 @@
    "market": "First North",
    "sector": "Energi",
    "currency": "SEK",
-   "price": 0.45,
-   "turnover": 3106801
+   "price": 0.43,
+   "turnover": null
   },
   {
    "ticker": "MIPS",
@@ -5111,8 +5099,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 494,
-   "turnover": 5124328
+   "price": 491.4,
+   "turnover": null
   },
   {
    "ticker": "MOB",
@@ -5123,8 +5111,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 9.7,
-   "turnover": 202052
+   "price": 9.67,
+   "turnover": null
   },
   {
    "ticker": "MODEL",
@@ -5135,8 +5123,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 9.05,
-   "turnover": 12606
+   "price": 9,
+   "turnover": null
   },
   {
    "ticker": "MTG-A",
@@ -5147,7 +5135,7 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 104,
+   "price": 106,
    "turnover": null
   },
   {
@@ -5159,8 +5147,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 108.6,
-   "turnover": 6005176
+   "price": 108.3,
+   "turnover": null
   },
   {
    "ticker": "MODTX",
@@ -5171,8 +5159,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.1025,
-   "turnover": 26266
+   "price": 0.1085,
+   "turnover": null
   },
   {
    "ticker": "MOMENT",
@@ -5183,8 +5171,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 5.46,
-   "turnover": 31314
+   "price": 5.36,
+   "turnover": null
   },
   {
    "ticker": "MMGR-B",
@@ -5195,8 +5183,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 141.8,
-   "turnover": 1173668
+   "price": 139.8,
+   "turnover": null
   },
   {
    "ticker": "MORROW",
@@ -5207,8 +5195,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 18.4,
-   "turnover": 3866476
+   "price": 18.38,
+   "turnover": null
   },
   {
    "ticker": "MTI",
@@ -5219,8 +5207,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 0.7,
-   "turnover": 81
+   "price": 0.99,
+   "turnover": null
   },
   {
    "ticker": "MTRS",
@@ -5231,8 +5219,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 141.9,
-   "turnover": 76257080
+   "price": 140.35,
+   "turnover": null
   },
   {
    "ticker": "MYCR",
@@ -5243,8 +5231,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 318.6,
-   "turnover": 16321356
+   "price": 316.8,
+   "turnover": null
   },
   {
    "ticker": "SAFETY-B",
@@ -5255,8 +5243,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 18.62,
-   "turnover": 189693
+   "price": 18.94,
+   "turnover": null
   },
   {
    "ticker": "NANEXA",
@@ -5267,8 +5255,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 10.76,
-   "turnover": 3595276
+   "price": 10.88,
+   "turnover": null
   },
   {
    "ticker": "NANOC-B",
@@ -5279,7 +5267,7 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 3.82,
+   "price": 3.7,
    "turnover": null
   },
   {
@@ -5291,8 +5279,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 8.35,
-   "turnover": 45044
+   "price": 8.18,
+   "turnover": null
   },
   {
    "ticker": "NICA",
@@ -5303,8 +5291,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.155,
-   "turnover": 106633
+   "price": 0.158,
+   "turnover": null
   },
   {
    "ticker": "NAVIGO-STAM",
@@ -5315,8 +5303,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 2.23,
-   "turnover": 2194
+   "price": 2.08,
+   "turnover": null
   },
   {
    "ticker": "NAVIGO-PREF",
@@ -5327,8 +5315,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 141.5,
-   "turnover": 299036
+   "price": 140,
+   "turnover": null
   },
   {
    "ticker": "NAXS",
@@ -5339,8 +5327,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 36.7,
-   "turnover": 64023
+   "price": 36.2,
+   "turnover": null
   },
   {
    "ticker": "NCAB",
@@ -5351,8 +5339,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 76.3,
-   "turnover": 1480829
+   "price": 75.6,
+   "turnover": null
   },
   {
    "ticker": "NCC-A",
@@ -5363,8 +5351,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 203,
-   "turnover": 573090
+   "price": 202,
+   "turnover": null
   },
   {
    "ticker": "NCC-B",
@@ -5375,8 +5363,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 203.4,
-   "turnover": 6834203
+   "price": 203,
+   "turnover": null
   },
   {
    "ticker": "NMAN",
@@ -5387,8 +5375,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 150.2,
-   "turnover": 1693048
+   "price": 149.8,
+   "turnover": null
   },
   {
    "ticker": "NEEMS-B",
@@ -5399,8 +5387,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 1.77,
-   "turnover": 7104
+   "price": 1.71,
+   "turnover": null
   },
   {
    "ticker": "NELLY",
@@ -5411,8 +5399,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 36.44,
-   "turnover": 2060770
+   "price": 36.16,
+   "turnover": null
   },
   {
    "ticker": "NEOBO",
@@ -5423,8 +5411,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 19.1,
-   "turnover": 2998238
+   "price": 19,
+   "turnover": null
   },
   {
    "ticker": "NEOLA",
@@ -5435,8 +5423,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.384,
-   "turnover": 2440
+   "price": 0.364,
+   "turnover": null
   },
   {
    "ticker": "NEO-B",
@@ -5447,8 +5435,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.822,
-   "turnover": 90357
+   "price": 0.878,
+   "turnover": null
   },
   {
    "ticker": "NEPA",
@@ -5460,7 +5448,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 8.24,
-   "turnover": 77102
+   "turnover": null
   },
   {
    "ticker": "NETI-B",
@@ -5471,8 +5459,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 2.575,
-   "turnover": 557514
+   "price": 2.57,
+   "turnover": null
   },
   {
    "ticker": "NINFRA",
@@ -5483,8 +5471,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 2.72,
-   "turnover": 161466
+   "price": 2.74,
+   "turnover": null
   },
   {
    "ticker": "BBROOM",
@@ -5495,8 +5483,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 14.5,
-   "turnover": 1562
+   "price": 14.4,
+   "turnover": null
   },
   {
    "ticker": "NNH",
@@ -5507,8 +5495,8 @@
    "market": "First North",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 16.2,
-   "turnover": 31941
+   "price": 16,
+   "turnover": null
   },
   {
    "ticker": "NEWA-B",
@@ -5519,8 +5507,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 101.2,
-   "turnover": 7977605
+   "price": 101,
+   "turnover": null
   },
   {
    "ticker": "NEWBRY",
@@ -5531,8 +5519,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 2,
-   "turnover": 31670
+   "price": 2.06,
+   "turnover": null
   },
   {
    "ticker": "NEXAM",
@@ -5543,8 +5531,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 2.32,
-   "turnover": 33949
+   "price": 2.45,
+   "turnover": null
   },
   {
    "ticker": "NXTCL",
@@ -5556,7 +5544,7 @@
    "sector": "Hälsovård",
    "currency": "SEK",
    "price": 0.26,
-   "turnover": 17554
+   "turnover": null
   },
   {
    "ticker": "NIBE-B",
@@ -5567,8 +5555,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 41.45,
-   "turnover": 42108563
+   "price": 41.5,
+   "turnover": null
   },
   {
    "ticker": "NICO",
@@ -5579,8 +5567,8 @@
    "market": "First North",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 1.04,
-   "turnover": 268
+   "price": 1.23,
+   "turnover": null
   },
   {
    "ticker": "BOAT",
@@ -5591,8 +5579,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 11.5,
-   "turnover": 125575
+   "price": 12.5,
+   "turnover": null
   },
   {
    "ticker": "NITRO",
@@ -5603,8 +5591,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 1.13,
-   "turnover": 35719
+   "price": 1.14,
+   "turnover": null
   },
   {
    "ticker": "NIVI-B",
@@ -5615,8 +5603,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 44.6,
-   "turnover": 391075
+   "price": 44.15,
+   "turnover": null
   },
   {
    "ticker": "NOBA",
@@ -5627,8 +5615,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 101.8,
-   "turnover": 12666186
+   "price": 102,
+   "turnover": null
   },
   {
    "ticker": "NOBI",
@@ -5639,8 +5627,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 12.392,
-   "turnover": 2062999
+   "price": 12.426,
+   "turnover": null
   },
   {
    "ticker": "NOLA-B",
@@ -5651,8 +5639,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 55.1,
-   "turnover": 1112616
+   "price": 54.9,
+   "turnover": null
   },
   {
    "ticker": "NRDAMP",
@@ -5663,8 +5651,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 6.3,
-   "turnover": 46565
+   "price": 6.99,
+   "turnover": null
   },
   {
    "ticker": "NDA-SE",
@@ -5675,8 +5663,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 181.45,
-   "turnover": 56056075
+   "price": 181.8,
+   "turnover": null
   },
   {
    "ticker": "NFGAB",
@@ -5688,7 +5676,7 @@
    "sector": "Finans",
    "currency": "SEK",
    "price": 29,
-   "turnover": 22144
+   "turnover": null
   },
   {
    "ticker": "NIO",
@@ -5699,8 +5687,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 0.63,
-   "turnover": 11682
+   "price": 0.7,
+   "turnover": null
   },
   {
    "ticker": "LEVEL",
@@ -5711,8 +5699,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 0.263,
-   "turnover": 8438
+   "price": 0.258,
+   "turnover": null
   },
   {
    "ticker": "NORB-B",
@@ -5723,8 +5711,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 8.3,
-   "turnover": 219770
+   "price": 8.4,
+   "turnover": null
   },
   {
    "ticker": "NOTEK",
@@ -5736,7 +5724,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 7,
-   "turnover": 5185
+   "turnover": null
   },
   {
    "ticker": "SAVE",
@@ -5747,8 +5735,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 358.6,
-   "turnover": 6240950
+   "price": 359.2,
+   "turnover": null
   },
   {
    "ticker": "NREST",
@@ -5759,8 +5747,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 315,
-   "turnover": 605855
+   "price": 310,
+   "turnover": null
   },
   {
    "ticker": "NORDVI",
@@ -5771,8 +5759,8 @@
    "market": "First North",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 0.3855,
-   "turnover": 123545
+   "price": 0.3995,
+   "turnover": null
   },
   {
    "ticker": "NORION",
@@ -5784,7 +5772,7 @@
    "sector": "Finans",
    "currency": "SEK",
    "price": 78,
-   "turnover": 110738056
+   "turnover": null
   },
   {
    "ticker": "NOSA",
@@ -5795,8 +5783,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.4,
-   "turnover": 67210
+   "price": 0.3945,
+   "turnover": null
   },
   {
    "ticker": "NOTE",
@@ -5807,8 +5795,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 155.3,
-   "turnover": 3792606
+   "price": 154.6,
+   "turnover": null
   },
   {
    "ticker": "NTEK-B",
@@ -5820,7 +5808,7 @@
    "sector": "Teknik",
    "currency": "SEK",
    "price": 67.3,
-   "turnover": 139368
+   "turnover": null
   },
   {
    "ticker": "NP3",
@@ -5832,7 +5820,7 @@
    "sector": "Fastigheter",
    "currency": "SEK",
    "price": 265.5,
-   "turnover": 895381
+   "turnover": null
   },
   {
    "ticker": "NP3-PREF",
@@ -5843,8 +5831,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 30.15,
-   "turnover": 1321839
+   "price": 30.2,
+   "turnover": null
   },
   {
    "ticker": "NYAB",
@@ -5856,7 +5844,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 8.26,
-   "turnover": 5131179
+   "turnover": null
   },
   {
    "ticker": "NYOR",
@@ -5867,8 +5855,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 7.3,
-   "turnover": 206249
+   "price": 7.14,
+   "turnover": null
   },
   {
    "ticker": "OBSE",
@@ -5879,8 +5867,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.3715,
-   "turnover": 220441
+   "price": 0.41,
+   "turnover": null
   },
   {
    "ticker": "OCTV-SDB",
@@ -5891,8 +5879,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 221.8,
-   "turnover": 12389533
+   "price": 223.5,
+   "turnover": null
   },
   {
    "ticker": "OEM-B",
@@ -5903,8 +5891,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 169,
-   "turnover": 3197540
+   "price": 168.6,
+   "turnover": null
   },
   {
    "ticker": "OGUN-B",
@@ -5915,8 +5903,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 26.3,
-   "turnover": 110586
+   "price": 26.4,
+   "turnover": null
   },
   {
    "ticker": "ONCO",
@@ -5927,8 +5915,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 1.517,
-   "turnover": 1329376
+   "price": 1.501,
+   "turnover": null
   },
   {
    "ticker": "ONCOZ",
@@ -5939,8 +5927,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 2.35,
-   "turnover": 29018
+   "price": 2.415,
+   "turnover": null
   },
   {
    "ticker": "ONEF",
@@ -5951,8 +5939,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 20,
-   "turnover": 148204
+   "price": 19.6,
+   "turnover": null
   },
   {
    "ticker": "OBAB",
@@ -5963,8 +5951,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 20.7,
-   "turnover": 4932
+   "price": 20.5,
+   "turnover": null
   },
   {
    "ticker": "OODA",
@@ -5975,7 +5963,7 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 10.06,
+   "price": 10.32,
    "turnover": null
   },
   {
@@ -5987,8 +5975,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 97.2,
-   "turnover": 82643
+   "price": 95.6,
+   "turnover": null
   },
   {
    "ticker": "OPTI",
@@ -5999,8 +5987,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 1.856,
-   "turnover": 470505
+   "price": 1.89,
+   "turnover": null
   },
   {
    "ticker": "ORX",
@@ -6011,8 +5999,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.724,
-   "turnover": 2071368
+   "price": 0.734,
+   "turnover": null
   },
   {
    "ticker": "ORGC",
@@ -6023,8 +6011,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 0.39,
-   "turnover": 24258
+   "price": 0.37,
+   "turnover": null
   },
   {
    "ticker": "ORRON",
@@ -6036,7 +6024,7 @@
    "sector": "Energi",
    "currency": "SEK",
    "price": 9.27,
-   "turnover": 19640773
+   "turnover": null
   },
   {
    "ticker": "ORTIN",
@@ -6059,7 +6047,7 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 1.27,
+   "price": 1.31,
    "turnover": null
   },
   {
@@ -6071,7 +6059,7 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 1.16,
+   "price": 0.752,
    "turnover": null
   },
   {
@@ -6083,8 +6071,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 10.28,
-   "turnover": 136098
+   "price": 10.24,
+   "turnover": null
   },
   {
    "ticker": "OSSD",
@@ -6095,8 +6083,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 3.715,
-   "turnover": 525068
+   "price": 3.695,
+   "turnover": null
   },
   {
    "ticker": "OVZON",
@@ -6107,8 +6095,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 37.1,
-   "turnover": 13773132
+   "price": 36.7,
+   "turnover": null
   },
   {
    "ticker": "OXE",
@@ -6119,8 +6107,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 0.214,
-   "turnover": 12603
+   "price": 0.218,
+   "turnover": null
   },
   {
    "ticker": "PNDX-B",
@@ -6132,7 +6120,7 @@
    "sector": "Fastigheter",
    "currency": "SEK",
    "price": 191.2,
-   "turnover": 2315967
+   "turnover": null
   },
   {
    "ticker": "PDX",
@@ -6143,8 +6131,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 135.3,
-   "turnover": 2606230
+   "price": 134.7,
+   "turnover": null
   },
   {
    "ticker": "PAX",
@@ -6155,8 +6143,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 72.6,
-   "turnover": 251782
+   "price": 72.8,
+   "turnover": null
   },
   {
    "ticker": "PEAB-B",
@@ -6167,8 +6155,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 107.5,
-   "turnover": 4576355
+   "price": 107.6,
+   "turnover": null
   },
   {
    "ticker": "PERP-B",
@@ -6179,8 +6167,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 1.27,
-   "turnover": 15508
+   "price": 1.26,
+   "turnover": null
   },
   {
    "ticker": "PTRK",
@@ -6191,8 +6179,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 12.95,
-   "turnover": 60810
+   "price": 13.2,
+   "turnover": null
   },
   {
    "ticker": "PIERCE",
@@ -6203,8 +6191,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 9.1,
-   "turnover": 564576
+   "price": 9.06,
+   "turnover": null
   },
   {
    "ticker": "PILA",
@@ -6215,8 +6203,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 1.385,
-   "turnover": 25662
+   "price": 1.35,
+   "turnover": null
   },
   {
    "ticker": "PION-B",
@@ -6227,8 +6215,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 7.56,
-   "turnover": 6481
+   "price": 7.58,
+   "turnover": null
   },
   {
    "ticker": "PLAZ-B",
@@ -6239,8 +6227,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 69.3,
-   "turnover": 731987
+   "price": 69.4,
+   "turnover": null
   },
   {
    "ticker": "POLYG",
@@ -6251,8 +6239,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 2.26,
-   "turnover": 13654
+   "price": 2.24,
+   "turnover": null
   },
   {
    "ticker": "PCELL",
@@ -6263,8 +6251,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 22.4,
-   "turnover": 3024743
+   "price": 22.22,
+   "turnover": null
   },
   {
    "ticker": "PUBLI",
@@ -6275,8 +6263,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 19.97,
-   "turnover": 2997262
+   "price": 19.94,
+   "turnover": null
   },
   {
    "ticker": "PRCO-B",
@@ -6287,8 +6275,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 17.6,
-   "turnover": 253726
+   "price": 17.4,
+   "turnover": null
   },
   {
    "ticker": "PREC",
@@ -6299,8 +6287,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.4895,
-   "turnover": 530965
+   "price": 0.4835,
+   "turnover": null
   },
   {
    "ticker": "PCOM-B",
@@ -6311,8 +6299,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 0.935,
-   "turnover": 24047
+   "price": 0.96,
+   "turnover": null
   },
   {
    "ticker": "SNX",
@@ -6323,8 +6311,8 @@
    "market": "First North",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 34.2,
-   "turnover": 293702
+   "price": 34.75,
+   "turnover": null
   },
   {
    "ticker": "PREV-B",
@@ -6335,8 +6323,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 80.6,
-   "turnover": 1376984
+   "price": 80.8,
+   "turnover": null
   },
   {
    "ticker": "PRIC-B",
@@ -6347,8 +6335,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 5.92,
-   "turnover": 680950
+   "price": 5.88,
+   "turnover": null
   },
   {
    "ticker": "PJ",
@@ -6359,8 +6347,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 30.1,
-   "turnover": 510883
+   "price": 30.65,
+   "turnover": null
   },
   {
    "ticker": "PRISMA",
@@ -6371,8 +6359,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 31.4,
-   "turnover": 1826982
+   "price": 31.5,
+   "turnover": null
   },
   {
    "ticker": "PACT",
@@ -6383,8 +6371,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 174,
-   "turnover": 5360708
+   "price": 174.8,
+   "turnover": null
   },
   {
    "ticker": "PROF-B",
@@ -6396,7 +6384,7 @@
    "sector": "Råvaror",
    "currency": "SEK",
    "price": 117,
-   "turnover": 29951
+   "turnover": null
   },
   {
    "ticker": "PRFO",
@@ -6407,8 +6395,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 6.38,
-   "turnover": 61348
+   "price": 6.44,
+   "turnover": null
   },
   {
    "ticker": "PRO",
@@ -6419,8 +6407,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 9.35,
-   "turnover": 30078
+   "price": 9.05,
+   "turnover": null
   },
   {
    "ticker": "PROGEN",
@@ -6431,8 +6419,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.109,
-   "turnover": 63243
+   "price": 0.1105,
+   "turnover": null
   },
   {
    "ticker": "QLINEA",
@@ -6443,8 +6431,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 12,
-   "turnover": 24113
+   "price": 11.85,
+   "turnover": null
   },
   {
    "ticker": "QBEN",
@@ -6455,8 +6443,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 4.9,
-   "turnover": 111084
+   "price": 5.44,
+   "turnover": null
   },
   {
    "ticker": "QBIM",
@@ -6467,8 +6455,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 0.168,
-   "turnover": 11118
+   "price": 0.154,
+   "turnover": null
   },
   {
    "ticker": "QIIWI",
@@ -6479,8 +6467,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 5.98,
-   "turnover": 3221
+   "price": 6,
+   "turnover": null
   },
   {
    "ticker": "QAIR",
@@ -6491,8 +6479,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 14.1,
-   "turnover": 34823
+   "price": 14.2,
+   "turnover": null
   },
   {
    "ticker": "QLIFE",
@@ -6503,8 +6491,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.899,
-   "turnover": 66510
+   "price": 0.92,
+   "turnover": null
   },
   {
    "ticker": "QLIRO",
@@ -6515,8 +6503,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 23.2,
-   "turnover": 193700
+   "price": 23.3,
+   "turnover": null
   },
   {
    "ticker": "QCORE",
@@ -6528,7 +6516,7 @@
    "sector": "Teknik",
    "currency": "SEK",
    "price": 0.276,
-   "turnover": 1104
+   "turnover": null
   },
   {
    "ticker": "QSYS",
@@ -6539,8 +6527,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 38.35,
-   "turnover": 412059
+   "price": 39,
+   "turnover": null
   },
   {
    "ticker": "RAIL",
@@ -6551,8 +6539,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 33.4,
-   "turnover": 1009440
+   "price": 33.5,
+   "turnover": null
   },
   {
    "ticker": "RAKE",
@@ -6563,8 +6551,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 2.06,
-   "turnover": 83371
+   "price": 2.04,
+   "turnover": null
   },
   {
    "ticker": "RPLAN",
@@ -6575,8 +6563,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.452,
-   "turnover": 768
+   "price": 0.45,
+   "turnover": null
   },
   {
    "ticker": "RATO-A",
@@ -6587,8 +6575,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 47.7,
-   "turnover": 17850
+   "price": 47.9,
+   "turnover": null
   },
   {
    "ticker": "RATO-B",
@@ -6599,8 +6587,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 48.12,
-   "turnover": 5609684
+   "price": 48,
+   "turnover": null
   },
   {
    "ticker": "RAY-B",
@@ -6611,8 +6599,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 161.2,
-   "turnover": 11257667
+   "price": 162.2,
+   "turnover": null
   },
   {
    "ticker": "REALFI",
@@ -6623,8 +6611,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 0.0366,
-   "turnover": 47546
+   "price": 0.0376,
+   "turnover": null
   },
   {
    "ticker": "REJL-B",
@@ -6635,8 +6623,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 145.8,
-   "turnover": 482417
+   "price": 145.4,
+   "turnover": null
   },
   {
    "ticker": "RROS",
@@ -6647,8 +6635,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 2.54,
-   "turnover": 813977
+   "price": 2.48,
+   "turnover": null
   },
   {
    "ticker": "RUG",
@@ -6659,8 +6647,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 86,
-   "turnover": 326998
+   "price": 85.2,
+   "turnover": null
   },
   {
    "ticker": "RUSTA",
@@ -6671,8 +6659,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 85.3,
-   "turnover": 3946447
+   "price": 84.9,
+   "turnover": null
   },
   {
    "ticker": "RVRC",
@@ -6683,8 +6671,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 59.6,
-   "turnover": 5372271
+   "price": 59.4,
+   "turnover": null
   },
   {
    "ticker": "ROKO-B",
@@ -6695,8 +6683,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 2090,
-   "turnover": 1635620
+   "price": 2075,
+   "turnover": null
   },
   {
    "ticker": "S2M",
@@ -6707,8 +6695,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.0088,
-   "turnover": 429530
+   "price": 0.008,
+   "turnover": null
   },
   {
    "ticker": "SAAB-B",
@@ -6719,8 +6707,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 764.8,
-   "turnover": 258424072
+   "price": 770.3,
+   "turnover": null
   },
   {
    "ticker": "SFL",
@@ -6731,8 +6719,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 2.66,
-   "turnover": 7508
+   "price": 2.67,
+   "turnover": null
   },
   {
    "ticker": "SFTR",
@@ -6743,8 +6731,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 3.66,
-   "turnover": 9692
+   "price": 3.8,
+   "turnover": null
   },
   {
    "ticker": "SAGA-A",
@@ -6755,8 +6743,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 199,
-   "turnover": 129298
+   "price": 202,
+   "turnover": null
   },
   {
    "ticker": "SAGA-B",
@@ -6767,8 +6755,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 199.9,
-   "turnover": 2748752
+   "price": 199.2,
+   "turnover": null
   },
   {
    "ticker": "SAGA-D",
@@ -6779,8 +6767,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 33.55,
-   "turnover": 3164777
+   "price": 33.4,
+   "turnover": null
   },
   {
    "ticker": "SALIX",
@@ -6791,8 +6779,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 66.6,
-   "turnover": 513191
+   "price": 66.1,
+   "turnover": null
   },
   {
    "ticker": "SALT-B",
@@ -6803,8 +6791,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 3.815,
-   "turnover": 655128
+   "price": 3.785,
+   "turnover": null
   },
   {
    "ticker": "SBB-B",
@@ -6815,8 +6803,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 2.382,
-   "turnover": 8396639
+   "price": 2.373,
+   "turnover": null
   },
   {
    "ticker": "SBB-D",
@@ -6827,8 +6815,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 6.74,
-   "turnover": 1893474
+   "price": 6.76,
+   "turnover": null
   },
   {
    "ticker": "SAMPO-SEK",
@@ -6839,8 +6827,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 118.4,
-   "turnover": 1875386
+   "price": 118.65,
+   "turnover": null
   },
   {
    "ticker": "SAND",
@@ -6851,8 +6839,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 350.6,
-   "turnover": 84044540
+   "price": 351.6,
+   "turnover": null
   },
   {
    "ticker": "SANION",
@@ -6863,8 +6851,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 10.4,
-   "turnover": 1192240
+   "price": 10.15,
+   "turnover": null
   },
   {
    "ticker": "YIELD",
@@ -6875,8 +6863,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 1.355,
-   "turnover": 17482
+   "price": 1.33,
+   "turnover": null
   },
   {
    "ticker": "SAXG",
@@ -6887,8 +6875,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 9.4,
-   "turnover": 131606
+   "price": 9.5,
+   "turnover": null
   },
   {
    "ticker": "SCA-A",
@@ -6899,8 +6887,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 106.5,
-   "turnover": 269290
+   "price": 107,
+   "turnover": null
   },
   {
    "ticker": "SCA-B",
@@ -6911,8 +6899,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 106.8,
-   "turnover": 21235249
+   "price": 106.3,
+   "turnover": null
   },
   {
    "ticker": "SBOK-B",
@@ -6924,7 +6912,7 @@
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
    "price": 47.5,
-   "turnover": 59949
+   "turnover": null
   },
   {
    "ticker": "SCST",
@@ -6935,8 +6923,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 171,
-   "turnover": 6678766
+   "price": 171.8,
+   "turnover": null
   },
   {
    "ticker": "SHOT",
@@ -6947,8 +6935,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 110.7,
-   "turnover": 4230493
+   "price": 110.6,
+   "turnover": null
   },
   {
    "ticker": "SDOS",
@@ -6959,19 +6947,7 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.348,
-   "turnover": 45735
-  },
-  {
-   "ticker": "SES",
-   "symbol": "SES",
-   "yahoo": "SES.ST",
-   "name": "Scandinavian Enviro Systems",
-   "isin": "SE0005877560",
-   "market": "First North",
-   "sector": "Industri",
-   "currency": "SEK",
-   "price": 0.0246,
+   "price": 0.352,
    "turnover": null
   },
   {
@@ -6983,8 +6959,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 11.8,
-   "turnover": 77002
+   "price": 12.3,
+   "turnover": null
   },
   {
    "ticker": "SCIB",
@@ -6996,7 +6972,7 @@
    "sector": "Hälsovård",
    "currency": "SEK",
    "price": 7.96,
-   "turnover": 17921
+   "turnover": null
   },
   {
    "ticker": "SDIP-B",
@@ -7007,8 +6983,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 269,
-   "turnover": 3984427
+   "price": 270.8,
+   "turnover": null
   },
   {
    "ticker": "SEAF",
@@ -7019,8 +6995,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 6.94,
-   "turnover": 45642
+   "price": 6.98,
+   "turnover": null
   },
   {
    "ticker": "STW",
@@ -7032,7 +7008,7 @@
    "sector": "Energi",
    "currency": "SEK",
    "price": 14.5,
-   "turnover": 299245
+   "turnover": null
   },
   {
    "ticker": "SEB-A",
@@ -7043,8 +7019,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 209.4,
-   "turnover": 88973370
+   "price": 209.5,
+   "turnover": null
   },
   {
    "ticker": "SEB-C",
@@ -7055,8 +7031,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 216,
-   "turnover": 1669977
+   "price": 216.5,
+   "turnover": null
   },
   {
    "ticker": "SECT-B",
@@ -7067,8 +7043,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 426.8,
-   "turnover": 5825587
+   "price": 425.4,
+   "turnover": null
   },
   {
    "ticker": "SECU-B",
@@ -7079,8 +7055,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 168.7,
-   "turnover": 17678408
+   "price": 168.8,
+   "turnover": null
   },
   {
    "ticker": "SEDANA",
@@ -7091,8 +7067,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 9.82,
-   "turnover": 569563
+   "price": 9.92,
+   "turnover": null
   },
   {
    "ticker": "SGG",
@@ -7103,8 +7079,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 35.6,
-   "turnover": 180420
+   "price": 35.9,
+   "turnover": null
   },
   {
    "ticker": "SENZA",
@@ -7116,7 +7092,7 @@
    "sector": "Hälsovård",
    "currency": "SEK",
    "price": 5.02,
-   "turnover": 129217
+   "turnover": null
   },
   {
    "ticker": "SEZI",
@@ -7127,8 +7103,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 4.18,
-   "turnover": 1867317
+   "price": 4.26,
+   "turnover": null
   },
   {
    "ticker": "SERT",
@@ -7140,7 +7116,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 0.4,
-   "turnover": 69250
+   "turnover": null
   },
   {
    "ticker": "SNM-SDB",
@@ -7151,8 +7127,8 @@
    "market": "First North",
    "sector": "Energi",
    "currency": "SEK",
-   "price": 1.598,
-   "turnover": 467805
+   "price": 1.594,
+   "turnover": null
   },
   {
    "ticker": "SIBEK",
@@ -7164,7 +7140,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 48.7,
-   "turnover": 27574
+   "turnover": null
   },
   {
    "ticker": "SILEX",
@@ -7175,8 +7151,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 154.25,
-   "turnover": 3063736
+   "price": 153.05,
+   "turnover": null
   },
   {
    "ticker": "SIVI",
@@ -7188,7 +7164,7 @@
    "sector": "Kraftförsörjning",
    "currency": "SEK",
    "price": 125,
-   "turnover": 224138
+   "turnover": null
   },
   {
    "ticker": "SIMRIS-B",
@@ -7199,8 +7175,8 @@
    "market": "First North",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 0.0996,
-   "turnover": 1095
+   "price": 0.0862,
+   "turnover": null
   },
   {
    "ticker": "SINCH",
@@ -7211,8 +7187,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 43.99,
-   "turnover": 15786278
+   "price": 44.27,
+   "turnover": null
   },
   {
    "ticker": "SINT",
@@ -7223,8 +7199,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 134,
-   "turnover": 787139
+   "price": 133,
+   "turnover": null
   },
   {
    "ticker": "SIVE",
@@ -7235,8 +7211,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 13.93,
-   "turnover": 24637494
+   "price": 13.55,
+   "turnover": null
   },
   {
    "ticker": "SKA-B",
@@ -7247,8 +7223,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 332.8,
-   "turnover": 62664466
+   "price": 332.6,
+   "turnover": null
   },
   {
    "ticker": "SKF-A",
@@ -7259,8 +7235,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 277,
-   "turnover": 313151
+   "price": 275.5,
+   "turnover": null
   },
   {
    "ticker": "SKF-B",
@@ -7272,7 +7248,7 @@
    "sector": "Råvaror",
    "currency": "SEK",
    "price": 276.3,
-   "turnover": 45932974
+   "turnover": null
   },
   {
    "ticker": "SKFVER-A",
@@ -7283,8 +7259,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 92.8,
-   "turnover": 3453761
+   "price": 92.9,
+   "turnover": null
   },
   {
    "ticker": "SKFVER-B",
@@ -7295,8 +7271,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 75.6,
-   "turnover": 39123049
+   "price": 74.1,
+   "turnover": null
   },
   {
    "ticker": "SKIS-B",
@@ -7307,8 +7283,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 194.9,
-   "turnover": 2905193
+   "price": 194.3,
+   "turnover": null
   },
   {
    "ticker": "SKOLON",
@@ -7319,8 +7295,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 25,
-   "turnover": 34028
+   "price": 24.4,
+   "turnover": null
   },
   {
    "ticker": "SKMO",
@@ -7331,8 +7307,8 @@
    "market": "First North",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 47.2,
-   "turnover": 78088
+   "price": 47,
+   "turnover": null
   },
   {
    "ticker": "SLEEP",
@@ -7343,8 +7319,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 24.5,
-   "turnover": 103704
+   "price": 24.75,
+   "turnover": null
   },
   {
    "ticker": "SEYE",
@@ -7355,8 +7331,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 43.5,
-   "turnover": 4561641
+   "price": 44.46,
+   "turnover": null
   },
   {
    "ticker": "SMCRT",
@@ -7367,8 +7343,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 18.5,
-   "turnover": 192305
+   "price": 18.88,
+   "turnover": null
   },
   {
    "ticker": "SOF-B",
@@ -7379,8 +7355,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 19.52,
-   "turnover": 729832
+   "price": 19.66,
+   "turnover": null
   },
   {
    "ticker": "SFAB",
@@ -7391,8 +7367,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 127.8,
-   "turnover": 652679
+   "price": 127.6,
+   "turnover": null
   },
   {
    "ticker": "SOLNA",
@@ -7403,8 +7379,8 @@
    "market": "First North",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 120,
-   "turnover": 19498
+   "price": 119.5,
+   "turnover": null
   },
   {
    "ticker": "SOLT",
@@ -7415,8 +7391,8 @@
    "market": "First North",
    "sector": "Energi",
    "currency": "SEK",
-   "price": 0.0432,
-   "turnover": 332010
+   "price": 0.0431,
+   "turnover": null
   },
   {
    "ticker": "SONE",
@@ -7427,8 +7403,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 4,
-   "turnover": 16456
+   "price": 3.9,
+   "turnover": null
   },
   {
    "ticker": "SPAGO",
@@ -7439,8 +7415,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.0238,
-   "turnover": 28697
+   "price": 0.024,
+   "turnover": null
   },
   {
    "ticker": "SPEC",
@@ -7451,8 +7427,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.0135,
-   "turnover": 82696
+   "price": 0.0139,
+   "turnover": null
   },
   {
    "ticker": "SPEONE",
@@ -7463,8 +7439,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.125,
-   "turnover": 27507
+   "price": 0.1295,
+   "turnover": null
   },
   {
    "ticker": "SPRINT",
@@ -7475,8 +7451,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 2.57,
-   "turnover": 210509
+   "price": 2.61,
+   "turnover": null
   },
   {
    "ticker": "SSAB-A",
@@ -7487,8 +7463,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 96.88,
-   "turnover": 10228281
+   "price": 96.48,
+   "turnover": null
   },
   {
    "ticker": "SSAB-B",
@@ -7499,8 +7475,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 98.86,
-   "turnover": 97656030
+   "price": 98.34,
+   "turnover": null
   },
   {
    "ticker": "STAR-A",
@@ -7511,8 +7487,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 0.0952,
-   "turnover": 3351
+   "price": 0.095,
+   "turnover": null
   },
   {
    "ticker": "STAR-B",
@@ -7523,8 +7499,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 0.0785,
-   "turnover": 52791
+   "price": 0.0777,
+   "turnover": null
   },
   {
    "ticker": "STEF-B",
@@ -7535,8 +7511,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 175.2,
-   "turnover": 1031769
+   "price": 174.8,
+   "turnover": null
   },
   {
    "ticker": "SFAST",
@@ -7547,8 +7523,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 12.02,
-   "turnover": 130355
+   "price": 12.04,
+   "turnover": null
   },
   {
    "ticker": "STIL",
@@ -7559,8 +7535,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 253,
-   "turnover": 955908
+   "price": 254.5,
+   "turnover": null
   },
   {
    "ticker": "SF",
@@ -7571,8 +7547,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 6.825,
-   "turnover": 2928403
+   "price": 6.745,
+   "turnover": null
   },
   {
    "ticker": "NTECH",
@@ -7583,8 +7559,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 69.15,
-   "turnover": 119375
+   "price": 69.55,
+   "turnover": null
   },
   {
    "ticker": "STWK",
@@ -7595,8 +7571,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 12.3,
-   "turnover": 7623
+   "price": 12.25,
+   "turnover": null
   },
   {
    "ticker": "STE-A",
@@ -7608,7 +7584,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 99,
-   "turnover": 476170
+   "turnover": null
   },
   {
    "ticker": "STE-R",
@@ -7619,8 +7595,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 97.85,
-   "turnover": 12234524
+   "price": 97.45,
+   "turnover": null
   },
   {
    "ticker": "STOR-B",
@@ -7631,8 +7607,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 11.765,
-   "turnover": 6665130
+   "price": 11.705,
+   "turnover": null
   },
   {
    "ticker": "STORY-B",
@@ -7643,8 +7619,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 130.4,
-   "turnover": 6114888
+   "price": 130.3,
+   "turnover": null
   },
   {
    "ticker": "STUDBO",
@@ -7656,7 +7632,7 @@
    "sector": "Fastigheter",
    "currency": "SEK",
    "price": 1.16,
-   "turnover": 563892
+   "turnover": null
   },
   {
    "ticker": "SVIK",
@@ -7668,7 +7644,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 193.6,
-   "turnover": 3141417
+   "turnover": null
   },
   {
    "ticker": "SUBGEN",
@@ -7679,8 +7655,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.0064,
-   "turnover": 33253
+   "price": 0.0068,
+   "turnover": null
   },
   {
    "ticker": "SUMMAS",
@@ -7691,8 +7667,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 0.921,
-   "turnover": 41474
+   "price": 0.9,
+   "turnover": null
   },
   {
    "ticker": "SUS",
@@ -7703,8 +7679,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 79.05,
-   "turnover": 11783970
+   "price": 78.6,
+   "turnover": null
   },
   {
    "ticker": "SHB-A",
@@ -7715,8 +7691,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 160.9,
-   "turnover": 132090362
+   "price": 160.6,
+   "turnover": null
   },
   {
    "ticker": "SHB-B",
@@ -7727,8 +7703,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 250,
-   "turnover": 8033171
+   "price": 249.8,
+   "turnover": null
   },
   {
    "ticker": "SVEAF-B",
@@ -7739,8 +7715,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 37.3,
-   "turnover": 4775256
+   "price": 37.2,
+   "turnover": null
   },
   {
    "ticker": "SVED-B",
@@ -7751,8 +7727,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 59.1,
-   "turnover": 1172082
+   "price": 58.6,
+   "turnover": null
   },
   {
    "ticker": "AERO",
@@ -7764,7 +7740,7 @@
    "sector": "Råvaror",
    "currency": "SEK",
    "price": 0.42,
-   "turnover": 25133
+   "turnover": null
   },
   {
    "ticker": "SVEVIK",
@@ -7775,8 +7751,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 49.8,
-   "turnover": 73701
+   "price": 49.9,
+   "turnover": null
   },
   {
    "ticker": "SVOL-A",
@@ -7787,7 +7763,7 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 110,
+   "price": 112,
    "turnover": null
   },
   {
@@ -7799,8 +7775,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 69.4,
-   "turnover": 5382910
+   "price": 69.3,
+   "turnover": null
   },
   {
    "ticker": "SWEC-A",
@@ -7812,7 +7788,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 149,
-   "turnover": 526967
+   "turnover": null
   },
   {
    "ticker": "SWEC-B",
@@ -7823,8 +7799,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 150.1,
-   "turnover": 4857955
+   "price": 150,
+   "turnover": null
   },
   {
    "ticker": "SWED-A",
@@ -7835,8 +7811,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 405.2,
-   "turnover": 176963719
+   "price": 405.1,
+   "turnover": null
   },
   {
    "ticker": "BUY",
@@ -7847,8 +7823,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 6.85,
-   "turnover": 473298
+   "price": 7,
+   "turnover": null
   },
   {
    "ticker": "SECARE",
@@ -7859,8 +7835,8 @@
    "market": "First North",
    "sector": "Dagligvaror",
    "currency": "SEK",
-   "price": 19.1,
-   "turnover": 1567659
+   "price": 18.86,
+   "turnover": null
   },
   {
    "ticker": "SLP-B",
@@ -7871,8 +7847,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 39.25,
-   "turnover": 1536712
+   "price": 39.2,
+   "turnover": null
   },
   {
    "ticker": "SOBI",
@@ -7883,8 +7859,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 516.5,
-   "turnover": 25869173
+   "price": 516,
+   "turnover": null
   },
   {
    "ticker": "SYNACT",
@@ -7895,8 +7871,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 11.36,
-   "turnover": 1667834
+   "price": 10.92,
+   "turnover": null
   },
   {
    "ticker": "SYNSAM",
@@ -7907,8 +7883,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 61.4,
-   "turnover": 1722682
+   "price": 60.7,
+   "turnover": null
   },
   {
    "ticker": "SYSR",
@@ -7919,8 +7895,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 80.3,
-   "turnover": 1154999
+   "price": 80,
+   "turnover": null
   },
   {
    "ticker": "SODER",
@@ -7931,8 +7907,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 21.9,
-   "turnover": 11610
+   "price": 21.4,
+   "turnover": null
   },
   {
    "ticker": "TAGM-B",
@@ -7943,8 +7919,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 31.8,
-   "turnover": 117787
+   "price": 31.4,
+   "turnover": null
   },
   {
    "ticker": "TALK",
@@ -7955,8 +7931,8 @@
    "market": "First North",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 12.4,
-   "turnover": 7984
+   "price": 12,
+   "turnover": null
   },
   {
    "ticker": "TEL2-A",
@@ -7968,7 +7944,7 @@
    "sector": "Telekom",
    "currency": "SEK",
    "price": 170,
-   "turnover": 297682
+   "turnover": null
   },
   {
    "ticker": "TEL2-B",
@@ -7979,8 +7955,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 169.65,
-   "turnover": 29838408
+   "price": 169.2,
+   "turnover": null
   },
   {
    "ticker": "TELIA",
@@ -7991,8 +7967,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 53.5,
-   "turnover": 40085710
+   "price": 53.7,
+   "turnover": null
   },
   {
    "ticker": "TELLUS",
@@ -8003,8 +7979,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 8.04,
-   "turnover": 297
+   "price": 7.98,
+   "turnover": null
   },
   {
    "ticker": "TSEC",
@@ -8015,8 +7991,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 9.5,
-   "turnover": 23171
+   "price": 10,
+   "turnover": null
   },
   {
    "ticker": "TENEO",
@@ -8027,8 +8003,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.0109,
-   "turnover": 53079
+   "price": 0.0113,
+   "turnover": null
   },
   {
    "ticker": "TEQ",
@@ -8039,8 +8015,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 187.2,
-   "turnover": 3596603
+   "price": 189,
+   "turnover": null
   },
   {
    "ticker": "TERNOR",
@@ -8052,7 +8028,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 41.8,
-   "turnover": 1180958
+   "turnover": null
   },
   {
    "ticker": "THULE",
@@ -8063,8 +8039,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 224.6,
-   "turnover": 17337216
+   "price": 222.8,
+   "turnover": null
   },
   {
    "ticker": "TIETOS",
@@ -8075,8 +8051,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 213.6,
-   "turnover": 287096
+   "price": 212,
+   "turnover": null
   },
   {
    "ticker": "TINGS-A",
@@ -8087,8 +8063,8 @@
    "market": "First North",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 48.4,
-   "turnover": 15004
+   "price": 47.4,
+   "turnover": null
   },
   {
    "ticker": "TINGS-B",
@@ -8100,7 +8076,7 @@
    "sector": "Fastigheter",
    "currency": "SEK",
    "price": 38.2,
-   "turnover": 382
+   "turnover": null
   },
   {
    "ticker": "TINGS-PREF",
@@ -8111,8 +8087,8 @@
    "market": "First North",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 340.5,
-   "turnover": 262322
+   "price": 342,
+   "turnover": null
   },
   {
    "ticker": "TITA-B",
@@ -8123,8 +8099,8 @@
    "market": "First North",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 6.84,
-   "turnover": 2476
+   "price": 6.98,
+   "turnover": null
   },
   {
    "ticker": "TOBII",
@@ -8135,8 +8111,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.745,
-   "turnover": 712272
+   "price": 0.763,
+   "turnover": null
   },
   {
    "ticker": "TOURN",
@@ -8147,8 +8123,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 3.05,
-   "turnover": 115
+   "price": 2.95,
+   "turnover": null
   },
   {
    "ticker": "TRAC-B",
@@ -8159,8 +8135,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 262,
-   "turnover": 221292
+   "price": 263,
+   "turnover": null
   },
   {
    "ticker": "TRAIN-B",
@@ -8171,8 +8147,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 4.66,
-   "turnover": 190712
+   "price": 4.72,
+   "turnover": null
   },
   {
    "ticker": "TRANS",
@@ -8183,8 +8159,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 4.65,
-   "turnover": 21012
+   "price": 4.655,
+   "turnover": null
   },
   {
    "ticker": "8TRA",
@@ -8195,8 +8171,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 418.6,
-   "turnover": 7201792
+   "price": 417.6,
+   "turnover": null
   },
   {
    "ticker": "TREL-B",
@@ -8207,8 +8183,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 492,
-   "turnover": 11216351
+   "price": 490.4,
+   "turnover": null
   },
   {
    "ticker": "TRIAN-B",
@@ -8219,8 +8195,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 18.55,
-   "turnover": 83732
+   "price": 18.65,
+   "turnover": null
   },
   {
    "ticker": "TRIBO-B",
@@ -8231,8 +8207,8 @@
    "market": "First North",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 0.231,
-   "turnover": 16917
+   "price": 0.228,
+   "turnover": null
   },
   {
    "ticker": "TROAX",
@@ -8243,8 +8219,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Råvaror",
    "currency": "SEK",
-   "price": 151.2,
-   "turnover": 6075079
+   "price": 150.8,
+   "turnover": null
   },
   {
    "ticker": "TRUE-B",
@@ -8255,8 +8231,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 30.97,
-   "turnover": 6863673
+   "price": 31.11,
+   "turnover": null
   },
   {
    "ticker": "TANGEN-B",
@@ -8267,8 +8243,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 92.2,
-   "turnover": 3935362
+   "price": 91.45,
+   "turnover": null
   },
   {
    "ticker": "UNIBAP",
@@ -8279,8 +8255,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 14.02,
-   "turnover": 5225484
+   "price": 14.2,
+   "turnover": null
   },
   {
    "ticker": "UTG",
@@ -8291,8 +8267,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 19.55,
-   "turnover": 296452
+   "price": 19.95,
+   "turnover": null
   },
   {
    "ticker": "UPSALE",
@@ -8304,7 +8280,7 @@
    "sector": "Teknik",
    "currency": "SEK",
    "price": 25.5,
-   "turnover": 1838897
+   "turnover": null
   },
   {
    "ticker": "USWE",
@@ -8316,7 +8292,7 @@
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
    "price": 6.05,
-   "turnover": 677
+   "turnover": null
   },
   {
    "ticker": "VBG-B",
@@ -8328,7 +8304,7 @@
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
    "price": 353.5,
-   "turnover": 2310894
+   "turnover": null
   },
   {
    "ticker": "VEFAB",
@@ -8339,8 +8315,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 1.658,
-   "turnover": 406039
+   "price": 1.65,
+   "turnover": null
   },
   {
    "ticker": "VSURE",
@@ -8351,8 +8327,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "EUR",
-   "price": 11.9,
-   "turnover": 1357413
+   "price": 11.975,
+   "turnover": null
   },
   {
    "ticker": "VERT-B",
@@ -8363,8 +8339,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 78.8,
-   "turnover": 249947
+   "price": 80.6,
+   "turnover": null
   },
   {
    "ticker": "VER",
@@ -8375,8 +8351,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 8.2,
-   "turnover": 1392703
+   "price": 8.16,
+   "turnover": null
   },
   {
    "ticker": "VETT",
@@ -8387,8 +8363,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 3.5,
-   "turnover": 404908
+   "price": 3.55,
+   "turnover": null
   },
   {
    "ticker": "VPLAY-A",
@@ -8411,8 +8387,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 1.128,
-   "turnover": 5427964
+   "price": 1.129,
+   "turnover": null
   },
   {
    "ticker": "VICO",
@@ -8423,8 +8399,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 12.44,
-   "turnover": 14343612
+   "price": 12.26,
+   "turnover": null
   },
   {
    "ticker": "VSSAB-B",
@@ -8435,8 +8411,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 158,
-   "turnover": 16853
+   "price": 153.5,
+   "turnover": null
   },
   {
    "ticker": "VIMAB",
@@ -8447,8 +8423,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 1.49,
-   "turnover": 250571
+   "price": 1.545,
+   "turnover": null
   },
   {
    "ticker": "VIMIAN",
@@ -8459,8 +8435,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 45.65,
-   "turnover": 1729875
+   "price": 45.6,
+   "turnover": null
   },
   {
    "ticker": "VIT-B",
@@ -8471,8 +8447,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 293,
-   "turnover": 10220744
+   "price": 291.8,
+   "turnover": null
   },
   {
    "ticker": "VITR",
@@ -8483,8 +8459,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 135.5,
-   "turnover": 4857730
+   "price": 134.8,
+   "turnover": null
   },
   {
    "ticker": "VIVE",
@@ -8495,8 +8471,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 7,
-   "turnover": 23533
+   "price": 7.01,
+   "turnover": null
   },
   {
    "ticker": "VNV",
@@ -8507,8 +8483,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 17.48,
-   "turnover": 2435520
+   "price": 17.5,
+   "turnover": null
   },
   {
    "ticker": "VO2",
@@ -8519,8 +8495,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 2.41,
-   "turnover": 131867
+   "price": 2.4,
+   "turnover": null
   },
   {
    "ticker": "VOLO",
@@ -8531,8 +8507,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 26.05,
-   "turnover": 2078401
+   "price": 26.15,
+   "turnover": null
   },
   {
    "ticker": "VOLO-PREF",
@@ -8544,7 +8520,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 622,
-   "turnover": 500198
+   "turnover": null
   },
   {
    "ticker": "VOLV-A",
@@ -8555,8 +8531,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 354.2,
-   "turnover": 7360339
+   "price": 353.6,
+   "turnover": null
   },
   {
    "ticker": "VOLV-B",
@@ -8567,8 +8543,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 354.1,
-   "turnover": 194258494
+   "price": 354.2,
+   "turnover": null
   },
   {
    "ticker": "VOLCAR-B",
@@ -8579,8 +8555,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 9.29,
-   "turnover": 28231859
+   "price": 9.252,
+   "turnover": null
   },
   {
    "ticker": "VUXEN",
@@ -8591,8 +8567,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 32.7,
-   "turnover": 615667
+   "price": 34.4,
+   "turnover": null
   },
   {
    "ticker": "VH",
@@ -8603,7 +8579,7 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 17.4,
+   "price": 18,
    "turnover": null
   },
   {
@@ -8615,8 +8591,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 31.5,
-   "turnover": 2171761
+   "price": 31.25,
+   "turnover": null
   },
   {
    "ticker": "WTW-A",
@@ -8628,7 +8604,7 @@
    "sector": "Industri",
    "currency": "SEK",
    "price": 24.5,
-   "turnover": 5708
+   "turnover": null
   },
   {
    "ticker": "WALL-B",
@@ -8639,8 +8615,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 42.12,
-   "turnover": 1731579
+   "price": 42.14,
+   "turnover": null
   },
   {
    "ticker": "WAYS",
@@ -8651,8 +8627,8 @@
    "market": "First North",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 39.5,
-   "turnover": 24926
+   "price": 40.2,
+   "turnover": null
   },
   {
    "ticker": "WRV",
@@ -8663,8 +8639,8 @@
    "market": "First North",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 2.7,
-   "turnover": 1358
+   "price": 2.72,
+   "turnover": null
   },
   {
    "ticker": "WPAY",
@@ -8675,8 +8651,8 @@
    "market": "First North",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 1.93,
-   "turnover": 1735499
+   "price": 1.925,
+   "turnover": null
   },
   {
    "ticker": "WPTG-B",
@@ -8687,8 +8663,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 11.3,
-   "turnover": 1803466
+   "price": 11.2,
+   "turnover": null
   },
   {
    "ticker": "WIHL",
@@ -8699,8 +8675,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Fastigheter",
    "currency": "SEK",
-   "price": 85,
-   "turnover": 2782516
+   "price": 84.65,
+   "turnover": null
   },
   {
    "ticker": "WISE",
@@ -8711,8 +8687,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 11.35,
-   "turnover": 511775
+   "price": 10.7,
+   "turnover": null
   },
   {
    "ticker": "WSG",
@@ -8723,8 +8699,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 93.75,
-   "turnover": 1494925
+   "price": 93.11,
+   "turnover": null
   },
   {
    "ticker": "WYLD",
@@ -8735,8 +8711,8 @@
    "market": "First North",
    "sector": "Telekom",
    "currency": "SEK",
-   "price": 0.188,
-   "turnover": 1397034
+   "price": 0.2,
+   "turnover": null
   },
   {
    "ticker": "WBGR-B",
@@ -8747,8 +8723,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 1.565,
-   "turnover": 292254
+   "price": 1.6,
+   "turnover": null
   },
   {
    "ticker": "XANO-B",
@@ -8759,8 +8735,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Industri",
    "currency": "SEK",
-   "price": 49.4,
-   "turnover": 416316
+   "price": 50.8,
+   "turnover": null
   },
   {
    "ticker": "XBRANE",
@@ -8771,8 +8747,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 11.15,
-   "turnover": 128051
+   "price": 10.9,
+   "turnover": null
   },
   {
    "ticker": "XINT",
@@ -8783,8 +8759,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.121,
-   "turnover": 18741
+   "price": 0.12,
+   "turnover": null
   },
   {
    "ticker": "XMR",
@@ -8795,8 +8771,8 @@
    "market": "First North",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 0.0224,
-   "turnover": 5203
+   "price": 0.0248,
+   "turnover": null
   },
   {
    "ticker": "XPC",
@@ -8807,8 +8783,8 @@
    "market": "First North",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 0.1485,
-   "turnover": 28407
+   "price": 0.149,
+   "turnover": null
   },
   {
    "ticker": "XSPRAY",
@@ -8819,8 +8795,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 7.33,
-   "turnover": 152552
+   "price": 7.66,
+   "turnover": null
   },
   {
    "ticker": "XVIVO",
@@ -8831,8 +8807,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Hälsovård",
    "currency": "SEK",
-   "price": 186.6,
-   "turnover": 8359729
+   "price": 187.5,
+   "turnover": null
   },
   {
    "ticker": "YUBICO",
@@ -8843,8 +8819,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Teknik",
    "currency": "SEK",
-   "price": 311.6,
-   "turnover": 84011466
+   "price": 315,
+   "turnover": null
   },
   {
    "ticker": "ZZ-B",
@@ -8855,8 +8831,8 @@
    "market": "First North",
    "sector": "Sällanköpsvaror",
    "currency": "SEK",
-   "price": 126.5,
-   "turnover": 3365563
+   "price": 126.4,
+   "turnover": null
   },
   {
    "ticker": "ORES",
@@ -8867,8 +8843,8 @@
    "market": "Nasdaq Stockholm",
    "sector": "Finans",
    "currency": "SEK",
-   "price": 149.4,
-   "turnover": 612943
+   "price": 149,
+   "turnover": null
   }
  ]
 }
